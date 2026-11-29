@@ -2,14 +2,14 @@
   "schema_version": "1.0.0",
   "taxonomy_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-11-28T16:15:26.756381Z",
+  "generated_at": "2026-11-29T08:02:34.358755Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-classification-v1",
   "coverage": {
     "eligible_count": 4877,
     "classified_count": 4246,
     "pending_count": 631,
-    "failed_count": 630,
+    "failed_count": 631,
     "coverage_ratio": 0.870617
   },
   "categories": [
@@ -227,6 +227,7 @@
     }
   ],
   "failed_repository_ids": [
+    291137,
     310611,
     455600,
     512295,

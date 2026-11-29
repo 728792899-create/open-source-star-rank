@@ -3,93 +3,93 @@
   "runs": {
     "localization": {
       "version": 1,
-      "id": "aa011a1b480141298a560fdf73b04893",
+      "id": "4bd580cc61f840b4bac0f61552a3e6c1",
       "kind": "localization",
-      "started_at": "2026-11-28T08:32:01.559179Z",
-      "finished_at": "2026-11-28T08:32:02.680483+00:00",
+      "started_at": "2026-11-29T08:02:28.000529Z",
+      "finished_at": "2026-11-29T08:02:29.238468+00:00",
       "model": "deepseek-flash",
       "attempted_projects": 20,
       "accepted_projects": 0,
       "failed_projects": 20,
       "failures": [
         {
+          "repository_id": 291137,
+          "reason": "provider_http"
+        },
+        {
           "repository_id": 17420614,
           "reason": "provider_http"
         },
         {
-          "repository_id": 19696006,
+          "repository_id": 254328371,
           "reason": "provider_http"
         },
         {
-          "repository_id": 136510559,
+          "repository_id": 332880689,
           "reason": "provider_http"
         },
         {
-          "repository_id": 159152904,
+          "repository_id": 436297812,
           "reason": "provider_http"
         },
         {
-          "repository_id": 332585863,
+          "repository_id": 500289888,
           "reason": "provider_http"
         },
         {
-          "repository_id": 638513786,
+          "repository_id": 666299222,
           "reason": "provider_http"
         },
         {
-          "repository_id": 944414751,
+          "repository_id": 725205304,
           "reason": "provider_http"
         },
         {
-          "repository_id": 950675454,
+          "repository_id": 1077819522,
           "reason": "provider_http"
         },
         {
-          "repository_id": 1155093426,
+          "repository_id": 1133883850,
           "reason": "provider_http"
         },
         {
-          "repository_id": 1347150649,
+          "repository_id": 1157102282,
           "reason": "provider_http"
         },
         {
-          "repository_id": 1349410105,
+          "repository_id": 1178583507,
           "reason": "provider_http"
         },
         {
-          "repository_id": 1350417673,
+          "repository_id": 1195360525,
           "reason": "provider_http"
         },
         {
-          "repository_id": 1351518263,
+          "repository_id": 1225384093,
           "reason": "provider_http"
         },
         {
-          "repository_id": 1354991988,
+          "repository_id": 1347104725,
           "reason": "provider_http"
         },
         {
-          "repository_id": 1356154557,
+          "repository_id": 1352278343,
           "reason": "provider_http"
         },
         {
-          "repository_id": 1356918624,
+          "repository_id": 1358080066,
           "reason": "provider_http"
         },
         {
-          "repository_id": 1358286075,
+          "repository_id": 1367501425,
           "reason": "provider_http"
         },
         {
-          "repository_id": 1359596777,
+          "repository_id": 1383809012,
           "reason": "provider_http"
         },
         {
-          "repository_id": 1372152799,
-          "reason": "provider_http"
-        },
-        {
-          "repository_id": 1377680623,
+          "repository_id": 1398080271,
           "reason": "provider_http"
         }
       ],
@@ -130,25 +130,25 @@
     },
     "classification": {
       "version": 1,
-      "id": "155f0afe1ccb4164b0fedfce3da7cc69",
+      "id": "d9fc905e1f034542bbcd3e69062139ec",
       "kind": "classification",
-      "started_at": "2026-11-28T08:32:07.636659Z",
-      "finished_at": "2026-11-28T08:32:08.807225+00:00",
+      "started_at": "2026-11-29T08:02:34.358755Z",
+      "finished_at": "2026-11-29T08:02:35.456427+00:00",
       "model": "deepseek-flash",
       "attempted_projects": 20,
       "accepted_projects": 0,
       "failed_projects": 20,
       "failures": [
         {
-          "repository_id": 310611,
+          "repository_id": 291137,
           "reason": "provider_http"
         },
         {
-          "repository_id": 3476845,
+          "repository_id": 512295,
           "reason": "provider_http"
         },
         {
-          "repository_id": 10270722,
+          "repository_id": 2517120,
           "reason": "provider_http"
         },
         {
@@ -156,67 +156,67 @@
           "reason": "provider_http"
         },
         {
-          "repository_id": 31181767,
+          "repository_id": 17883395,
           "reason": "provider_http"
         },
         {
-          "repository_id": 123345344,
+          "repository_id": 21180741,
           "reason": "provider_http"
         },
         {
-          "repository_id": 123732482,
+          "repository_id": 44726463,
           "reason": "provider_http"
         },
         {
-          "repository_id": 262932920,
+          "repository_id": 62519414,
           "reason": "provider_http"
         },
         {
-          "repository_id": 449091292,
+          "repository_id": 254328371,
           "reason": "provider_http"
         },
         {
-          "repository_id": 457006774,
+          "repository_id": 289344979,
           "reason": "provider_http"
         },
         {
-          "repository_id": 572922963,
+          "repository_id": 501385974,
           "reason": "provider_http"
         },
         {
-          "repository_id": 837073921,
+          "repository_id": 834082440,
           "reason": "provider_http"
         },
         {
-          "repository_id": 970046788,
+          "repository_id": 962871560,
           "reason": "provider_http"
         },
         {
-          "repository_id": 1006258471,
+          "repository_id": 998126845,
           "reason": "provider_http"
         },
         {
-          "repository_id": 1017945204,
+          "repository_id": 1133883850,
           "reason": "provider_http"
         },
         {
-          "repository_id": 1145374818,
+          "repository_id": 1269124956,
           "reason": "provider_http"
         },
         {
-          "repository_id": 1160289278,
+          "repository_id": 1276362063,
           "reason": "provider_http"
         },
         {
-          "repository_id": 1188652883,
+          "repository_id": 1302449868,
           "reason": "provider_http"
         },
         {
-          "repository_id": 1207639951,
+          "repository_id": 1344252356,
           "reason": "provider_http"
         },
         {
-          "repository_id": 1358295353,
+          "repository_id": 1344273611,
           "reason": "provider_http"
         }
       ],
