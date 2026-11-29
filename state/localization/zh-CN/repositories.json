@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-11-29T08:02:28.000529Z",
+  "generated_at": "2026-11-29T16:14:15.554956Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
-    "eligible_count": 4877,
-    "localized_count": 4668,
-    "pending_count": 209,
+    "eligible_count": 4959,
+    "localized_count": 4664,
+    "pending_count": 295,
     "failed_count": 209,
-    "coverage_ratio": 0.957146
+    "coverage_ratio": 0.940512
   },
   "repositories": [
     {
@@ -19462,15 +19462,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 658928958,
-      "source_full_name": "ollama/ollama",
-      "source_hash": "e0e2c470a322b71c4b1fd0eee68b5a30bfe2a92d71f4675bae2b521bb479c604",
-      "display_name_zh": "ollama｜本地大模型运行工具",
-      "description_zh": "快速上手运行 Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 等模型。",
-      "generated_at": "2026-09-24T04:29:49.592970Z",
-      "provenance": "model_api"
-    },
-    {
       "repository_id": 660333699,
       "source_full_name": "indexnetwork/index",
       "source_hash": "05227a607cbabcfbcbe3d04ef4ec97edd2eb98951ea51ce34b872873e00fa8f2",
@@ -31900,15 +31891,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 1203558071,
-      "source_full_name": "TencentCloud/TencentDB-Agent-Memory",
-      "source_hash": "75b5cf6b2f9d519df121b51cc2b83f01ce0d2f689ac97b4300db01d24de59e32",
-      "display_name_zh": "TencentDB-Agent-Memory｜AI 代理本地长期内存",
-      "description_zh": "TencentDB-Agent-Memory 通过 4 级渐进管道为 AI 代理提供完全本地的长期内存，无需任何外部 API 依赖。",
-      "generated_at": "2026-07-20T22:06:55.994311Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 1203736648,
       "source_full_name": "handy-computer/transcribe.cpp",
       "source_hash": "251bee4136ace2407d41ca449578a457d9cb6258148b2c97054a0120a6d3de2c",
@@ -32743,15 +32725,6 @@
       "display_name_zh": "comic-chat｜微软 Comic Chat IRC 客户端源码",
       "description_zh": "comic-chat 是微软 Comic Chat IRC 客户端的源代码。",
       "generated_at": "2026-07-18T00:14:53.937273Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 1226971975,
-      "source_full_name": "beenuar/AiSOC",
-      "source_hash": "a5f64ff6a1e6758c34f00b6071873352f58a0db7183b2d6196cdfcb3e4140f20",
-      "display_name_zh": "AiSOC｜AI安全运营中心（支持MITRE ATT&CK，MIT许可）",
-      "description_zh": "开源AI驱动的安全运营中心，支持告警融合、紫队演练、代理辅助分诊及MITRE ATT&CK调查，MIT许可，自托管。",
-      "generated_at": "2026-07-20T22:06:55.994311Z",
       "provenance": "github_models"
     },
     {
@@ -40339,15 +40312,6 @@
       "display_name_zh": "swiftui-logo-draw｜SwiftUI 标志绘制",
       "description_zh": null,
       "generated_at": "2026-09-27T05:55:57.020638Z",
-      "provenance": "model_api"
-    },
-    {
-      "repository_id": 1358571386,
-      "source_full_name": "okf-memory/okf-agent-memory",
-      "source_hash": "e84fc08315fc63ef793feca4962d87972adcde13e0ead495a2f246788d10f499",
-      "display_name_zh": "okf-agent-memory｜AI 编码智能体持久记忆",
-      "description_zh": "面向 AI 编码智能体的 Git 原生持久记忆。实现 Google OKF v0.2，具备 sub-300µs 内存内 BM25 搜索、嵌入式 MCP 服务器和渐进式披露。将 token 膨胀削减 80%，无需外部数据库或依赖，使用纯 Go 构建。",
-      "generated_at": "2026-09-26T05:39:29.399495Z",
       "provenance": "model_api"
     },
     {

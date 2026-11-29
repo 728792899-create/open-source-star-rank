@@ -2,9 +2,10 @@
   "schema_version": "1.4.0",
   "status": "ready",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-11-28T16:02:41Z",
-  "latest_date": "2026-11-28",
+  "updated_at": "2026-11-29T16:02:29Z",
+  "latest_date": "2026-11-29",
   "available_dates": [
+    "2026-11-29",
     "2026-11-28",
     "2026-11-27",
     "2026-11-26",
@@ -88,7 +89,7 @@
     "2026-07-20",
     "2026-07-16"
   ],
-  "candidate_count": 1999,
+  "candidate_count": 2000,
   "methodology_version": "candidate-pool-snapshot-v1",
   "freshness_threshold_hours": 36,
   "ranking_limit": 500,
@@ -99,25 +100,25 @@
       "recent_active": 500,
       "established_active": 500
     },
-    "unique_discovered_count": 1873,
+    "unique_discovered_count": 1883,
     "candidate_added_count": 100,
-    "candidate_removed_count": 101,
-    "api_request_count": 1610,
+    "candidate_removed_count": 99,
+    "api_request_count": 1591,
     "api_retry_count": 0,
-    "snapshot_expected_count": 1999,
-    "snapshot_complete_count": 1999,
+    "snapshot_expected_count": 2000,
+    "snapshot_complete_count": 2000,
     "snapshot_completeness": 1.0
   },
   "sampling": {
     "target_local_time": "00:20",
     "valid_window_start": "00:00",
     "valid_window_end": "03:00",
-    "latest_snapshot_at": "2026-11-28T16:02:41Z",
+    "latest_snapshot_at": "2026-11-29T16:02:29Z",
     "latest_snapshot_valid": true,
     "latest_snapshot_reason": "within_window",
-    "latest_valid_snapshot_at": "2026-11-28T16:02:41Z",
+    "latest_valid_snapshot_at": "2026-11-29T16:02:29Z",
     "consecutive_valid_snapshots": 2,
-    "next_scheduled_at": "2026-11-30T00:20:00+08:00",
+    "next_scheduled_at": "2026-12-01T00:20:00+08:00",
     "expected_first_ranking_at": null,
     "period_progress": {
       "7d": {
@@ -132,8 +133,9 @@
   },
   "periods": {
     "7d": {
-      "latest_date": "2026-11-28",
+      "latest_date": "2026-11-29",
       "available_dates": [
+        "2026-11-29",
         "2026-11-28",
         "2026-11-27",
         "2026-11-26",
@@ -189,8 +191,9 @@
       ]
     },
     "30d": {
-      "latest_date": "2026-11-28",
+      "latest_date": "2026-11-29",
       "available_dates": [
+        "2026-11-29",
         "2026-11-28",
         "2026-11-27"
       ]
