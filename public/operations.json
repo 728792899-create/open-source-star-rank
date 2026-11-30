@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "snapshot_at": "2026-11-29T16:02:29Z",
-  "ranking_date": "2026-11-29",
+  "snapshot_at": "2026-11-30T16:01:42Z",
+  "ranking_date": "2026-11-30",
   "observed_count": 2000,
   "sampling": {
     "target_local_time": "00:20",
     "valid_window_start": "00:00",
     "valid_window_end": "03:00",
-    "latest_snapshot_at": "2026-11-29T16:02:29Z",
+    "latest_snapshot_at": "2026-11-30T16:01:42Z",
     "latest_snapshot_valid": true,
     "latest_snapshot_reason": "within_window",
-    "latest_valid_snapshot_at": "2026-11-29T16:02:29Z",
+    "latest_valid_snapshot_at": "2026-11-30T16:01:42Z",
     "consecutive_valid_snapshots": 2,
-    "next_scheduled_at": "2026-12-01T00:20:00+08:00",
+    "next_scheduled_at": "2026-12-02T00:20:00+08:00",
     "expected_first_ranking_at": null,
     "period_progress": {
       "7d": {
@@ -27,23 +27,23 @@
   },
   "enrichment": {
     "translation": {
-      "generated_at": "2026-11-30T09:10:48.766178Z",
+      "generated_at": "2026-11-30T16:16:31.556787Z",
       "coverage": {
-        "eligible_count": 4959,
-        "localized_count": 4664,
-        "pending_count": 295,
+        "eligible_count": 5031,
+        "localized_count": 4649,
+        "pending_count": 382,
         "failed_count": 227,
-        "coverage_ratio": 0.940512
+        "coverage_ratio": 0.924071
       }
     },
     "classification": {
-      "generated_at": "2026-11-30T09:10:53.785161Z",
+      "generated_at": "2026-11-30T16:16:37.501116Z",
       "coverage": {
-        "eligible_count": 4959,
-        "classified_count": 4243,
-        "pending_count": 716,
+        "eligible_count": 5031,
+        "classified_count": 4227,
+        "pending_count": 804,
         "failed_count": 649,
-        "coverage_ratio": 0.855616
+        "coverage_ratio": 0.840191
       }
     }
   },

@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-11-30T10:55:04.630829Z",
+  "generated_at": "2026-11-30T16:16:31.556787Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
-    "eligible_count": 4957,
-    "localized_count": 4656,
-    "pending_count": 301,
+    "eligible_count": 5031,
+    "localized_count": 4649,
+    "pending_count": 382,
     "failed_count": 227,
-    "coverage_ratio": 0.939278
+    "coverage_ratio": 0.924071
   },
   "repositories": [
     {
@@ -11029,15 +11029,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 182502850,
-      "source_full_name": "GopeedLab/gopeed",
-      "source_hash": "f20acbf00498435bdb44444503f4972a9f919971c72d8048ef6b326570366454",
-      "display_name_zh": "gopeed｜HTTP 多协议下载管理器",
-      "description_zh": "gopeed 是一个基于 Golang 和 Flutter 的跨平台高速现代下载管理器，支持 HTTP、BitTorrent、Magnet 和 ed2k。",
-      "generated_at": "2026-07-21T00:56:52.153188Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 184456251,
       "source_full_name": "microsoft/PowerToys",
       "source_hash": "2a21b4b56bc390c55a160047d433831a2d20ac25018f173374435d4c9c2afc06",
@@ -13689,15 +13680,6 @@
       "source_hash": "4391df102084bfb2bc748d4320623a4e02b35fcaf2f1d49f5204a15b88dac3d8",
       "display_name_zh": "register｜子域名注册服务",
       "description_zh": "register 允许用户注册个性化的 '.is-a.dev' 子域名。",
-      "generated_at": "2026-07-17T00:57:38.909807Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 301244405,
-      "source_full_name": "atuinsh/atuin",
-      "source_hash": "cc5d72d8e1f02e4ced10ad4b108b002c2a1eaa808db2744272038908179e5492",
-      "display_name_zh": "atuin｜命令行增强工具",
-      "description_zh": "atuin 旨在提升命令行 shell 的使用体验。",
       "generated_at": "2026-07-17T00:57:38.909807Z",
       "provenance": "github_models"
     },
@@ -16834,15 +16816,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 517736014,
-      "source_full_name": "aandrew-me/ytDownloader",
-      "source_hash": "ee59980345e7c3907b2591288384f0150e0fdf5db29c90c2eeecf9b0a0a6564d",
-      "display_name_zh": "ytDownloader｜多站点视频音频下载器",
-      "description_zh": "桌面应用，支持从数百个网站下载视频和音频。",
-      "generated_at": "2026-07-20T04:28:39.695110Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 518122174,
       "source_full_name": "Meloong-Git/PCL",
       "source_hash": "538e187aa806b05a1ddab71abd948a8298dd6ef9fbcba6240d3f84754bc3502e",
@@ -18742,15 +18715,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 625069454,
-      "source_full_name": "DiningFactory/panda-vpn-pro",
-      "source_hash": "6dabf21255b6c402e036796fb99a0ec6dd460c5604b1978eb2a8a32a828b08e6",
-      "display_name_zh": "panda-vpn-pro｜VPN客户端",
-      "description_zh": "提供VPN服务的客户端，支持多种代理软件，适合科学上网和翻墙使用。",
-      "generated_at": "2026-07-20T21:57:48.387086Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 625618736,
       "source_full_name": "zhuowei/LearningIOSurfaceAccelerator",
       "source_hash": "f529f2f47a62b2e254ca33b988bc19a07c0e4bb42010dcdd4907c5a66f2e26f6",
@@ -19822,15 +19786,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 679086250,
-      "source_full_name": "XiaoYouChR/Ghost-Downloader-3",
-      "source_hash": "d639cb6c1a1693f4639da317890998529ee1cb2a17993d3e28ca26f6fa35b651",
-      "display_name_zh": "Ghost-Downloader-3｜AI 加速跨平台多协议下载器",
-      "description_zh": "基于 Python 和 Qt 构建的跨平台多协议并发下载器，集成 AI 加速和流畅设计。",
-      "generated_at": "2026-07-18T00:14:53.937273Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 679222494,
       "source_full_name": "getsolus/packages",
       "source_hash": "3ef431db358cdc1347746d9962e3acbf6e658a8fe72662dc533bfd0602cd2668",
@@ -19882,15 +19837,6 @@
       "display_name_zh": "automq｜基于 S3 的无盘 Kafka（支持 AZ）",
       "description_zh": "基于 S3 的无盘 Kafka®，支持多可用区（AZ），具备秒级自动扩展和低延迟特性。",
       "generated_at": "2026-07-20T05:34:33.694685Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 680196753,
-      "source_full_name": "moesnow/March7thAssistant",
-      "source_hash": "c4bde582a5534cfeb8edc4f23f543bc501e3685663c5478364f62cca151b0bb1",
-      "display_name_zh": "March7thAssistant｜三月七小助手",
-      "description_zh": "崩坏：星穹铁道的全自动三月七小助手。",
-      "generated_at": "2026-07-19T07:03:48.394229Z",
       "provenance": "github_models"
     },
     {
@@ -31484,15 +31430,6 @@
       "description_zh": "WebOS的SSAP工具集。",
       "generated_at": "2026-07-21T00:56:52.153188Z",
       "provenance": "github_models"
-    },
-    {
-      "repository_id": 1196232857,
-      "source_full_name": "0sec-labs/foxguard",
-      "source_hash": "e720f439361130733b9edfbcf6cc7239a8276430061b0f707a00ac2f5c9d61df",
-      "display_name_zh": "foxguard｜通用代码安全扫描器",
-      "description_zh": "用 Rust 编写的快速通用代码安全扫描器。开箱即用：支持 14 种语言、用于分诊的 TUI、密钥检测、后量子审计、差异感知扫描等。",
-      "generated_at": "2026-09-26T05:39:29.399495Z",
-      "provenance": "model_api"
     },
     {
       "repository_id": 1196321162,
