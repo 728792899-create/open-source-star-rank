@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-11-30T09:10:48.766178Z",
+  "generated_at": "2026-11-30T10:55:04.630829Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
-    "eligible_count": 4959,
-    "localized_count": 4664,
-    "pending_count": 295,
+    "eligible_count": 4957,
+    "localized_count": 4656,
+    "pending_count": 301,
     "failed_count": 227,
-    "coverage_ratio": 0.940512
+    "coverage_ratio": 0.939278
   },
   "repositories": [
     {
@@ -5449,15 +5449,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 45512989,
-      "source_full_name": "xitu/gold-miner",
-      "source_hash": "d3cac84f84196554e841c03503d84a23d9699a2df8534018aaa57ea62b0aaf94",
-      "display_name_zh": "gold-miner｜掘金翻译计划",
-      "description_zh": "gold-miner 是掘金翻译计划，致力于打造优质英译中技术社区和翻译平台。",
-      "generated_at": "2026-07-19T00:17:52.423389Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 45717250,
       "source_full_name": "tensorflow/tensorflow",
       "source_hash": "e31464b11c8b0720a6509b078963ff16083936cfee15568db54f653c7cd101cd",
@@ -8023,15 +8014,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 94367677,
-      "source_full_name": "jaredpalmer/formik",
-      "source_hash": "2cd9bac730d0b22aa5d0120199a88caa3db88a0cd2455f549c97162949fe85de",
-      "display_name_zh": "formik｜React表单构建工具",
-      "description_zh": "在React中构建表单的工具库",
-      "generated_at": "2026-07-18T05:26:34.961229Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 94498635,
       "source_full_name": "carbon-app/carbon",
       "source_hash": "023c6c9d879538697211905267b1c4fb3eeea096168c6431b3f48701ddedb793",
@@ -8487,15 +8469,6 @@
       "source_hash": "0d74ce1c42d74d7ca02806a13bc6dd67bcd05f14edd09c6c27af15674614291b",
       "display_name_zh": "podman｜OCI 容器与 Pod 管理工具",
       "description_zh": "podman｜管理 OCI 容器和 Pod 的工具",
-      "generated_at": "2026-07-18T05:26:34.961229Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 109343098,
-      "source_full_name": "serhii-londar/open-source-mac-os-apps",
-      "source_hash": "60140200cd778f51c8f92abfa836e0ba385c8273e6a6291b58cb6c84001a0860",
-      "display_name_zh": "open-source-mac-os-apps｜macOS 开源应用精选",
-      "description_zh": "macOS 开源应用精选列表。",
       "generated_at": "2026-07-18T05:26:34.961229Z",
       "provenance": "github_models"
     },
@@ -9100,15 +9073,6 @@
       "display_name_zh": "FreeTube｜开源隐私 YouTube 应用",
       "description_zh": "注重隐私的开源 YouTube 客户端应用",
       "generated_at": "2026-07-20T04:28:39.695110Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 123303402,
-      "source_full_name": "python-poetry/poetry",
-      "source_hash": "d20c7a4b05167faddf1057fafc1c9f0c5f7f3b4ccb222f2ffb1f8252f5cbe70f",
-      "display_name_zh": "poetry｜Python包和依赖管理",
-      "description_zh": "简化Python包管理和依赖管理的工具",
-      "generated_at": "2026-07-18T05:26:34.961229Z",
       "provenance": "github_models"
     },
     {
@@ -19840,15 +19804,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 678716433,
-      "source_full_name": "chen08209/FlClash",
-      "source_hash": "bd2d9844ca687af525a49d15656b6517671d71598118a5da946a9bab01f1d685",
-      "display_name_zh": "FlClash｜多平台代理客户端",
-      "description_zh": "基于ClashMeta的多平台代理客户端，简单易用，开源且无广告。",
-      "generated_at": "2026-07-19T07:03:48.394229Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 678973052,
       "source_full_name": "anthropics/claude-cookbooks",
       "source_hash": "7986759c5439bd1971d20960b7faf5781c0967da43dbb0ed40a23a5ff85ed6fc",
@@ -23314,15 +23269,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 881458615,
-      "source_full_name": "browser-use/browser-use",
-      "source_hash": "c5ff42fc8afd7619a1e53047b2ee38083f34809d4d4ccd1284f82b06950646c5",
-      "display_name_zh": "browser-use｜AI 浏览器代理 Python 库",
-      "description_zh": "用于 AI 浏览器代理的开源 Python 库，并提供 Browser Use Cloud：隐身浏览器与托管代理 API。",
-      "generated_at": "2026-10-16T05:13:26.992743Z",
-      "provenance": "model_api"
-    },
-    {
       "repository_id": 881804112,
       "source_full_name": "xixu-me/xget",
       "source_hash": "823de5bed1afd82f58195e5d11b246a82aaadfe6f3f12a55b8f7d6e470ec3804",
@@ -23815,15 +23761,6 @@
       "display_name_zh": "GKI_KernelSU_SUSFS｜GKI2 5.10 内核与 KSU 和 SUSFS",
       "description_zh": "包含 Wild KSU 和 SUSFS 的 GKI2 5.10+ 内核。",
       "generated_at": "2026-07-20T21:57:48.387086Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 909213664,
-      "source_full_name": "TauricResearch/TradingAgents",
-      "source_hash": "939bc61143d3365344b4feebe4348319c7cbcb26a3676afe6b9f592f8c792fb9",
-      "display_name_zh": "TradingAgents｜LLM多智能体交易框架",
-      "description_zh": "多智能体大型语言模型金融交易框架",
-      "generated_at": "2026-07-21T00:56:52.153188Z",
       "provenance": "github_models"
     },
     {
@@ -30033,15 +29970,6 @@
       "source_hash": "05313c7b36da8d57e64944787870d6546840bb8bdf1acdbd8461f2ffa430e742",
       "display_name_zh": "4-Zone-Keyboard-RGB-Toolkit｜四区键盘定制工具",
       "description_zh": "为四区键盘定制的工具，提供多种酷炫功能。",
-      "generated_at": "2026-07-19T17:30:28.788483Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 1163834030,
-      "source_full_name": "CloakHQ/CloakBrowser",
-      "source_hash": "234ce316d93f455a368ef19428bce46d9bec896054e47efa8a43d8abd0fecc8e",
-      "display_name_zh": "CloakBrowser｜隐身Chromium浏览器（30项测试通过）",
-      "description_zh": "基于Chromium的隐身浏览器，能通过所有机器人检测测试。作为Playwright的替代方案，包含源代码级指纹修补，30项测试全部通过。",
       "generated_at": "2026-07-19T17:30:28.788483Z",
       "provenance": "github_models"
     },
