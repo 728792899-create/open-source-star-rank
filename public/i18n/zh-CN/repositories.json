@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-11-30T16:16:31.556787Z",
+  "generated_at": "2026-12-01T16:19:09.417714Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
-    "eligible_count": 5031,
-    "localized_count": 4649,
-    "pending_count": 382,
+    "eligible_count": 5115,
+    "localized_count": 4644,
+    "pending_count": 471,
     "failed_count": 227,
-    "coverage_ratio": 0.924071
+    "coverage_ratio": 0.907918
   },
   "repositories": [
     {
@@ -27400,15 +27400,6 @@
       "provenance": "model_api"
     },
     {
-      "repository_id": 1086419061,
-      "source_full_name": "vectorize-io/hindsight",
-      "source_hash": "ed2be513c46f354b6dc54a6dbb5e43aed4fd3024b7a0acc05f7a9262101e07e1",
-      "display_name_zh": "hindsight｜会学习的智能体记忆",
-      "description_zh": "Hindsight：会学习的智能体记忆。",
-      "generated_at": "2026-09-24T04:29:49.592970Z",
-      "provenance": "model_api"
-    },
-    {
       "repository_id": 1086502772,
       "source_full_name": "cloudflare/kumo",
       "source_hash": "21ac0364fbf0c5725511b5fe433c74efb395563c1dfd40934705c81d1b279278",
@@ -27722,15 +27713,6 @@
       "description_zh": "你喜爱的排班管理应用！",
       "generated_at": "2026-09-26T05:39:29.399495Z",
       "provenance": "model_api"
-    },
-    {
-      "repository_id": 1101281251,
-      "source_full_name": "kurikomi-labs/komi-store",
-      "source_hash": "cf3747f21146a4d38e507ac3dd32a47584b11eb9d502771d20b337ea5b3490c8",
-      "display_name_zh": "komi-store｜开发者应用商店",
-      "description_zh": "面向开发者的免费开源应用商店，支持 GitHub、Codeberg 和 Forgejo 平台，便捷浏览和安装应用",
-      "generated_at": "2026-07-20T21:57:48.387086Z",
-      "provenance": "github_models"
     },
     {
       "repository_id": 1101973827,
@@ -28611,15 +28593,6 @@
       "source_hash": "a0b0caf6229e542e7d337d4ff4745493e3399ff089bbd5262acdc27c8a252b9b",
       "display_name_zh": "eggroll-embedding-trainer｜基于进化策略的 NDCG 优化工具",
       "description_zh": "eggroll-embedding-trainer 是一个基于 PyTorch 的进化策略实现，用于无梯度优化神经信息检索系统中的 NDCG。",
-      "generated_at": "2026-07-19T17:30:28.788483Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 1130564872,
-      "source_full_name": "koala73/worldmonitor",
-      "source_hash": "9a04fb6606b35ad267d1919ae52200957bae66d0f2ebc99e0e223aec0a37ed6e",
-      "display_name_zh": "worldmonitor｜AI 驱动的全球实时情报仪表盘",
-      "description_zh": "worldmonitor 是一个实时全球情报仪表盘，集成 AI 驱动的新闻聚合、地缘政治监控和基础设施跟踪。",
       "generated_at": "2026-07-19T17:30:28.788483Z",
       "provenance": "github_models"
     },
@@ -30658,15 +30631,6 @@
       "provenance": "model_api"
     },
     {
-      "repository_id": 1179264259,
-      "source_full_name": "garrytan/gstack",
-      "source_hash": "ae3bf714710aa17e296003205c35b42f3740fc7fe88d3b8690d99e8713d3dc4b",
-      "display_name_zh": "gstack｜包含23工具的Claude Code配置支持CEO和QA",
-      "description_zh": "Garry Tan的Claude Code配置，包含23个工具，涵盖CEO、设计师、工程经理、发布经理、文档工程师和QA角色。",
-      "generated_at": "2026-07-17T03:53:49.761324Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 1179363570,
       "source_full_name": "tw93/Waza",
       "source_hash": "75b9f47151a01d67906636e73e49a4708d78ee9bce8d37c036e4a1dc428e846e",
@@ -32438,15 +32402,6 @@
       "description_zh": "Obsidian-Compact-UI-Component 是 Obsidian 的紧凑型用户界面组件。",
       "generated_at": "2026-07-21T19:32:19.354346Z",
       "provenance": "github_models"
-    },
-    {
-      "repository_id": 1224172037,
-      "source_full_name": "t8y2/dbx",
-      "source_hash": "a4129bf19455a361e40fa5167effeb262593d4c83c291405d99eef4837595e6b",
-      "display_name_zh": "dbx｜轻量级跨平台数据库客户端",
-      "description_zh": "25 MB 轻量级跨平台数据库客户端，支持 100+ 数据库，包括 MySQL、PostgreSQL、SQLite、Redis、MongoDB、DuckDB、SQL Server 和达梦。内置 AI、MCP Server、CLI，提供桌面端与 Docker 版本。",
-      "generated_at": "2026-09-26T05:39:29.399495Z",
-      "provenance": "model_api"
     },
     {
       "repository_id": 1224392175,
