@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-01T16:47:48.278677Z",
+  "generated_at": "2026-12-02T16:19:04.677670Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
-    "eligible_count": 5115,
-    "localized_count": 4644,
-    "pending_count": 471,
+    "eligible_count": 5148,
+    "localized_count": 4641,
+    "pending_count": 507,
     "failed_count": 246,
-    "coverage_ratio": 0.907918
+    "coverage_ratio": 0.901515
   },
   "repositories": [
     {
@@ -18211,15 +18211,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 600596928,
-      "source_full_name": "LibreChat-AI/LibreChat",
-      "source_hash": "563a10621b0b2aaf846178710b051aa3151b0f878246d3e5800400b6076c5bf7",
-      "display_name_zh": "LibreChat｜增强版聊天平台",
-      "description_zh": "增强版 ChatGPT 克隆，支持 Agents、MCP、Skills、DeepSeek、Anthropic、AWS、OpenAI、Responses API、Azure、Groq、o1、GPT-5、Mistral、OpenRouter、Vertex AI、Gemini、Artifacts、AI 模型切换、消息搜索、Code Interpreter、langchain、DALL-E-3、OpenAPI Actions、Functions、安全多用户认证与预设，开源可自托管。",
-      "generated_at": "2026-09-25T05:32:45.254187Z",
-      "provenance": "model_api"
-    },
-    {
       "repository_id": 600886023,
       "source_full_name": "ratatui/ratatui",
       "source_hash": "ad06e74ce04ef1c3011f343fa74a7dde12a06588309018a11048c6a5611e4a98",
@@ -22430,15 +22421,6 @@
       "description_zh": "安卓多任务管理器，支持桌面式多窗口和远程访问。",
       "generated_at": "2026-07-21T00:56:52.153188Z",
       "provenance": "github_models"
-    },
-    {
-      "repository_id": 832452447,
-      "source_full_name": "web-infra-dev/midscene",
-      "source_hash": "3bf66dd748e82f3ba57b83a2b3596d68c499076d3e61830bc85c12fd419727a7",
-      "display_name_zh": "midscene｜自然语言端到端测试工具",
-      "description_zh": "像人一样观察界面，用自然语言进行端到端测试。",
-      "generated_at": "2026-10-16T05:13:26.992743Z",
-      "provenance": "model_api"
     },
     {
       "repository_id": 832690363,
@@ -31528,15 +31510,6 @@
       "display_name_zh": "Comfyui-Segment-Queue-Runner｜Comfyui分段队列运行器",
       "description_zh": null,
       "generated_at": "2026-07-21T19:32:19.354346Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 1200204014,
-      "source_full_name": "brycewang-stanford/Auto-Empirical-Research-Skills",
-      "source_hash": "9ce59916150a6cb88de36463c329e624f308e548743e2cdcd6b7b85b9509d345",
-      "display_name_zh": "Auto-Empirical-Research-Skills｜23 000 8 AI REAP 实证研究技能库",
-      "description_zh": "精选 23,000+ AI Agent 技能库，覆盖8大社会科学学科的实证研究，由斯坦福 REAP 维护。",
-      "generated_at": "2026-07-21T04:09:00.150793Z",
       "provenance": "github_models"
     },
     {
