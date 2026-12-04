@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-04T01:33:58.458779Z",
+  "generated_at": "2026-12-04T16:16:03.525885Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
-    "eligible_count": 5163,
-    "localized_count": 4637,
-    "pending_count": 526,
+    "eligible_count": 5167,
+    "localized_count": 4635,
+    "pending_count": 532,
     "failed_count": 283,
-    "coverage_ratio": 0.898121
+    "coverage_ratio": 0.897039
   },
   "repositories": [
     {
@@ -28156,15 +28156,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 1117934283,
-      "source_full_name": "ZMGID/kivio",
-      "source_hash": "bea720811c0aab87687259289cfc89cbe453baff253550156f7f49c635dc5db3",
-      "display_name_zh": "kivio｜项目",
-      "description_zh": null,
-      "generated_at": "2026-09-26T05:39:29.399495Z",
-      "provenance": "model_api"
-    },
-    {
       "repository_id": 1117942206,
       "source_full_name": "gemini-cli-extensions/conductor",
       "source_hash": "18e0d62b469238e716825ef54c8e907187c9f695a8a3967bd13f33edc7336580",
@@ -29143,15 +29134,6 @@
       "display_name_zh": "Toonflow｜开源 AI 短剧与漫剧创作平台",
       "description_zh": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成，融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。",
       "generated_at": "2026-10-16T05:13:26.992743Z",
-      "provenance": "model_api"
-    },
-    {
-      "repository_id": 1145374818,
-      "source_full_name": "thaw-app/Thaw",
-      "source_hash": "d0f506dcf7d57e05c4b32574c7fbc7abc3425a88d5ec164103e652317e63f29d",
-      "display_name_zh": "Thaw｜菜单栏管理器",
-      "description_zh": "开源菜单栏管理器。",
-      "generated_at": "2026-09-25T05:32:45.254187Z",
       "provenance": "model_api"
     },
     {

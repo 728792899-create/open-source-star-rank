@@ -1,6 +1,6 @@
 {
   "schema_version": "1.4.0",
-  "updated_at": "2026-12-03T16:01:42Z",
+  "updated_at": "2026-12-04T16:01:49Z",
   "timezone": "Asia/Shanghai",
   "ranking_limit": 500,
   "page_size": 100,
@@ -24,6 +24,14 @@
     {
       "language": "Assembly",
       "slug": "assembly-44e7d4b2",
+      "candidate_count": 2,
+      "latest_date": null,
+      "available_dates": [],
+      "status": "accumulating"
+    },
+    {
+      "language": "Astro",
+      "slug": "astro-c490cce1",
       "candidate_count": 1,
       "latest_date": null,
       "available_dates": [],
@@ -32,9 +40,10 @@
     {
       "language": "C",
       "slug": "c-6b23c0d5",
-      "candidate_count": 62,
-      "latest_date": "2026-12-03",
+      "candidate_count": 60,
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -128,9 +137,10 @@
     {
       "language": "C#",
       "slug": "c-sharp",
-      "candidate_count": 41,
-      "latest_date": "2026-12-03",
+      "candidate_count": 40,
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -224,9 +234,10 @@
     {
       "language": "C++",
       "slug": "c-plus-plus",
-      "candidate_count": 147,
-      "latest_date": "2026-12-03",
+      "candidate_count": 146,
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -326,8 +337,8 @@
       "status": "accumulating"
     },
     {
-      "language": "Common Lisp",
-      "slug": "common-lisp-fedf9ff7",
+      "language": "CMake",
+      "slug": "cmake-e7efda82",
       "candidate_count": 1,
       "latest_date": null,
       "available_dates": [],
@@ -344,7 +355,7 @@
     {
       "language": "CSS",
       "slug": "css-b581e460",
-      "candidate_count": 3,
+      "candidate_count": 2,
       "latest_date": null,
       "available_dates": [],
       "status": "accumulating"
@@ -360,9 +371,10 @@
     {
       "language": "Dart",
       "slug": "dart-5a5c3f75",
-      "candidate_count": 14,
-      "latest_date": "2026-12-03",
+      "candidate_count": 16,
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -472,7 +484,7 @@
     {
       "language": "Elixir",
       "slug": "elixir-3315715a",
-      "candidate_count": 2,
+      "candidate_count": 3,
       "latest_date": null,
       "available_dates": [],
       "status": "accumulating"
@@ -510,27 +522,12 @@
       "status": "accumulating"
     },
     {
-      "language": "Fortran",
-      "slug": "fortran-92df3768",
-      "candidate_count": 1,
-      "latest_date": null,
-      "available_dates": [],
-      "status": "accumulating"
-    },
-    {
-      "language": "GDScript",
-      "slug": "gdscript-768df667",
-      "candidate_count": 1,
-      "latest_date": null,
-      "available_dates": [],
-      "status": "accumulating"
-    },
-    {
       "language": "Go",
       "slug": "go-6cc8519b",
-      "candidate_count": 178,
-      "latest_date": "2026-12-03",
+      "candidate_count": 176,
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -649,8 +646,9 @@
       "language": "HTML",
       "slug": "html-07239dbd",
       "candidate_count": 24,
-      "latest_date": "2026-12-03",
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -744,9 +742,10 @@
     {
       "language": "Java",
       "slug": "java-c1ba60ce",
-      "candidate_count": 63,
-      "latest_date": "2026-12-03",
+      "candidate_count": 61,
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -840,9 +839,10 @@
     {
       "language": "JavaScript",
       "slug": "javascript-b27ad06d",
-      "candidate_count": 144,
-      "latest_date": "2026-12-03",
+      "candidate_count": 142,
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -952,9 +952,10 @@
     {
       "language": "Jupyter Notebook",
       "slug": "jupyter-notebook-c98b6019",
-      "candidate_count": 11,
-      "latest_date": "2026-12-03",
+      "candidate_count": 12,
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -1048,9 +1049,10 @@
     {
       "language": "Kotlin",
       "slug": "kotlin-c78f6c97",
-      "candidate_count": 31,
-      "latest_date": "2026-12-03",
+      "candidate_count": 32,
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -1150,14 +1152,6 @@
       "status": "accumulating"
     },
     {
-      "language": "Less",
-      "slug": "less-ae5239ec",
-      "candidate_count": 1,
-      "latest_date": null,
-      "available_dates": [],
-      "status": "accumulating"
-    },
-    {
       "language": "LLVM",
       "slug": "llvm-6c02a321",
       "candidate_count": 2,
@@ -1169,8 +1163,9 @@
       "language": "Lua",
       "slug": "lua-b897ce72",
       "candidate_count": 9,
-      "latest_date": "2026-12-03",
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -1264,9 +1259,10 @@
     {
       "language": "Markdown",
       "slug": "markdown-0e52f6b9",
-      "candidate_count": 9,
-      "latest_date": "2026-12-03",
+      "candidate_count": 7,
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -1400,7 +1396,7 @@
     {
       "language": "Objective-C",
       "slug": "objective-c-c17c5f46",
-      "candidate_count": 1,
+      "candidate_count": 2,
       "latest_date": null,
       "available_dates": [],
       "status": "accumulating"
@@ -1424,9 +1420,10 @@
     {
       "language": "PHP",
       "slug": "php-0a6a1534",
-      "candidate_count": 29,
-      "latest_date": "2026-12-03",
+      "candidate_count": 26,
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -1520,7 +1517,7 @@
     {
       "language": "PowerShell",
       "slug": "powershell-55947b6c",
-      "candidate_count": 4,
+      "candidate_count": 5,
       "latest_date": "2026-11-30",
       "available_dates": [
         "2026-11-30",
@@ -1594,9 +1591,10 @@
     {
       "language": "Python",
       "slug": "python-18885f27",
-      "candidate_count": 422,
-      "latest_date": "2026-12-03",
+      "candidate_count": 424,
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -1704,19 +1702,12 @@
       "status": "accumulating"
     },
     {
-      "language": "Rhai",
-      "slug": "rhai-0a9e3c7c",
-      "candidate_count": 1,
-      "latest_date": null,
-      "available_dates": [],
-      "status": "accumulating"
-    },
-    {
       "language": "Ruby",
       "slug": "ruby-108040ac",
-      "candidate_count": 19,
-      "latest_date": "2026-12-03",
+      "candidate_count": 18,
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -1810,9 +1801,10 @@
     {
       "language": "Rust",
       "slug": "rust-d9aa89fd",
-      "candidate_count": 180,
-      "latest_date": "2026-12-03",
+      "candidate_count": 184,
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -1922,9 +1914,10 @@
     {
       "language": "Shell",
       "slug": "shell-a7332854",
-      "candidate_count": 28,
-      "latest_date": "2026-12-03",
+      "candidate_count": 27,
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -2050,9 +2043,10 @@
     {
       "language": "Swift",
       "slug": "swift-ae8ed274",
-      "candidate_count": 36,
-      "latest_date": "2026-12-03",
+      "candidate_count": 38,
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -2146,9 +2140,10 @@
     {
       "language": "TypeScript",
       "slug": "typescript-ed0504f7",
-      "candidate_count": 414,
-      "latest_date": "2026-12-03",
+      "candidate_count": 415,
+      "latest_date": "2026-12-04",
       "available_dates": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -2267,14 +2262,6 @@
       "language": "Vue",
       "slug": "vue-b111a2a2",
       "candidate_count": 2,
-      "latest_date": null,
-      "available_dates": [],
-      "status": "accumulating"
-    },
-    {
-      "language": "WebAssembly",
-      "slug": "webassembly-3cc64514",
-      "candidate_count": 1,
       "latest_date": null,
       "available_dates": [],
       "status": "accumulating"
