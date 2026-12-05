@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-05T08:34:15.762455Z",
+  "generated_at": "2026-12-05T16:14:05.464680Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
-    "eligible_count": 5167,
-    "localized_count": 4635,
-    "pending_count": 532,
+    "eligible_count": 5170,
+    "localized_count": 4634,
+    "pending_count": 536,
     "failed_count": 302,
-    "coverage_ratio": 0.897039
+    "coverage_ratio": 0.896325
   },
   "repositories": [
     {
@@ -41122,15 +41122,6 @@
       "display_name_zh": "WeVisDoc｜端到端文档解析器",
       "description_zh": "WeVisDoc 是面向页面图像的端到端文档解析器，基于 Qwen3-VL-2B-Instruct 与 Qwen3-VL-4B-Instruct 微调，可将页面转换为结构化 Markdown，并支持 LaTeX 公式与 HTML 表格。",
       "generated_at": "2026-09-30T06:05:05.752395Z",
-      "provenance": "model_api"
-    },
-    {
-      "repository_id": 1369732737,
-      "source_full_name": "LevinAi-arch/rtx-5070ti-laptop-160w-power-limit",
-      "source_hash": "12ee1ff6014402c9863c7a98563caa7a680c39a306558b2852481f0680d183d8",
-      "display_name_zh": "RTX 5070 Ti 笔记本｜160W 功耗上限研究",
-      "description_zh": "研究并验证在 Lenovo Legion Pro 5 Gen 10 上将 NVIDIA RTX 5070 Ti Laptop GPU 功耗上限从 140W 提升至 160W 的可行性。",
-      "generated_at": "2026-09-27T05:55:57.020638Z",
       "provenance": "model_api"
     },
     {
