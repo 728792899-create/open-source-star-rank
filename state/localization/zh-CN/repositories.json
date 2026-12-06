@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-06T08:20:44.306193Z",
+  "generated_at": "2026-12-06T16:18:13.509703Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
-    "eligible_count": 5170,
-    "localized_count": 4634,
-    "pending_count": 536,
+    "eligible_count": 5172,
+    "localized_count": 4632,
+    "pending_count": 540,
     "failed_count": 321,
-    "coverage_ratio": 0.896325
+    "coverage_ratio": 0.895592
   },
   "repositories": [
     {
@@ -28462,15 +28462,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 1128579105,
-      "source_full_name": "smithersai/smithers",
-      "source_hash": "316bdbc1459ded98eba2c5a4efadaa3f463de32b0461c395759a900c1a8d18b7",
-      "display_name_zh": "smithers｜智能体工作流框架",
-      "description_zh": "Smithers 是一个智能体工作流框架，可用简单的 TypeScript 配置文件定义工作流，并快速、持久、可靠地执行。",
-      "generated_at": "2026-09-26T05:39:29.399495Z",
-      "provenance": "model_api"
-    },
-    {
       "repository_id": 1128758910,
       "source_full_name": "HavenOverflow/Smiko",
       "source_hash": "2c0742ea1d0d1d1486bb7f88e7cf33b00291b60e5e9c68b77f1870519e4f34d2",
@@ -38971,15 +38962,6 @@
       "display_name_zh": "awesome-microduck｜Microduck 机器人资源列表",
       "description_zh": "面向 Pollen Robotics / Hugging Face Microduck 机器人的精选列表，涵盖软件、模拟器、策略、智能体工具与相关报道。",
       "generated_at": "2026-09-27T05:55:57.020638Z",
-      "provenance": "model_api"
-    },
-    {
-      "repository_id": 1351039692,
-      "source_full_name": "AlLHHH/ALH-Pro",
-      "source_hash": "18d49afb411e5a6d9e3dffce97ca5a6172484f5555293cc1017fc471b49bc6ba",
-      "display_name_zh": "ALH-Pro｜本地 AI 媒体增强工具",
-      "description_zh": "本地运行的开源 AI 图片/视频/音频增强工具：图片超分、AI 抠图、视频超分、视频补帧、去重、音频分离与增强（全部在本机完成）。",
-      "generated_at": "2026-10-07T06:38:40.599868Z",
       "provenance": "model_api"
     },
     {
