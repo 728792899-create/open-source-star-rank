@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-07T09:08:35.874318Z",
+  "generated_at": "2026-12-07T10:52:23.560815Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5172,
-    "localized_count": 4632,
-    "pending_count": 540,
+    "localized_count": 4627,
+    "pending_count": 545,
     "failed_count": 340,
-    "coverage_ratio": 0.895592
+    "coverage_ratio": 0.894625
   },
   "repositories": [
     {
@@ -2331,15 +2331,6 @@
       "source_hash": "ca9893173d7334ef25fd579e850eef0ab0d33621fe9fad479970d4eed6e686f1",
       "display_name_zh": "json｜JSON库",
       "description_zh": "用于现代C++的JSON库",
-      "generated_at": "2026-07-18T05:26:34.961229Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 11177928,
-      "source_full_name": "karan/Projects",
-      "source_hash": "e2d04dbb289637f0308cf978e74b557dc2e2062a3941c9a3e11e553c97f2d261",
-      "display_name_zh": "Projects｜实用项目列表",
-      "description_zh": "各种编程语言的实用项目列表",
       "generated_at": "2026-07-18T05:26:34.961229Z",
       "provenance": "github_models"
     },
@@ -15176,15 +15167,6 @@
       "description_zh": "TweetFeed 收集信息安全社区在 Twitter 上分享的失陷指标（IOCs），包括恶意 URLs、域名、IPs 以及 SHA256/MD5 哈希。",
       "generated_at": "2026-09-26T05:39:29.399495Z",
       "provenance": "model_api"
-    },
-    {
-      "repository_id": 394318710,
-      "source_full_name": "valinet/ExplorerPatcher",
-      "source_hash": "8ac36159799604b6ce449858f6023dd7b416ccc1253057b27909e452f18d394d",
-      "display_name_zh": "ExplorerPatcher｜Windows环境增强工具",
-      "description_zh": "该项目旨在提升Windows操作环境的使用体验。",
-      "generated_at": "2026-07-19T04:16:17.702546Z",
-      "provenance": "github_models"
     },
     {
       "repository_id": 394611603,
@@ -29344,15 +29326,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 1152014594,
-      "source_full_name": "AgriciDaniel/claude-seo",
-      "source_hash": "c98eef1b40d155319939eba410114cf1835db2998d2a253a60b5c0a9141ef97d",
-      "display_name_zh": "claude-seo｜包含25子技能18子代理的SEO工具支持PDF和APIs",
-      "description_zh": "Claude Code通用SEO技能，包含25个子技能和18个子代理，涵盖技术SEO、E-E-A-T、schema、GEO/AEO、反向链接、本地SEO、地图智能、语义聚类、电商SEO、国际SEO、Google APIs及PDF/Excel报告，支持DataForSEO、Firecrawl和Banana扩展。",
-      "generated_at": "2026-07-17T03:53:49.761324Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 1152145571,
       "source_full_name": "jau123/MeiGen-AI-Design-MCP",
       "source_hash": "9abd8f76d0d6d1bc3a4a4a024c47c4e4174890b2f207c318cd1ed973d8bfe845",
@@ -31882,15 +31855,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 1209966933,
-      "source_full_name": "morluto/rea",
-      "source_hash": "d41be71ea479004775be9d7318157de8477f8ab2370212cbcfb05d7d26fe5ac0",
-      "display_name_zh": "rea｜代理逆向工程工具",
-      "description_zh": "用代理逆向工程任何东西，从应用行为一直到原生二进制文件。",
-      "generated_at": "2026-10-16T05:13:26.992743Z",
-      "provenance": "model_api"
-    },
-    {
       "repository_id": 1210157044,
       "source_full_name": "caomaolufei/AIInfraGuide",
       "source_hash": "a945994160183884689ef9eca7e0024569b895ae8a2742d7a5c9835c660f5d9a",
@@ -32437,15 +32401,6 @@
       "display_name_zh": "deepsec｜基于编码代理的安全漏洞检测工具",
       "description_zh": "deepsec 是一个基于编码代理的安全工具，用于发现代码库中的漏洞。",
       "generated_at": "2026-07-20T04:28:39.695110Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 1226123343,
-      "source_full_name": "virgiliojr94/book-to-skill",
-      "source_hash": "1b9fa142ea026c89531fd12bd9f7356f556ec71b7090e3a161c2c06f9869804c",
-      "display_name_zh": "book-to-skill｜技术书籍 PDF 转换技能",
-      "description_zh": "将任何技术书籍 PDF 转换为 Claude Code 技能，方便学习、参考及工作中使用。",
-      "generated_at": "2026-07-16T05:19:11.000860Z",
       "provenance": "github_models"
     },
     {
