@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-07T10:52:23.560815Z",
+  "generated_at": "2026-12-07T16:19:57.903455Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5172,
-    "localized_count": 4627,
-    "pending_count": 545,
+    "localized_count": 4625,
+    "pending_count": 547,
     "failed_count": 340,
-    "coverage_ratio": 0.894625
+    "coverage_ratio": 0.894238
   },
   "repositories": [
     {
@@ -25249,15 +25249,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 979560403,
-      "source_full_name": "superplanehq/superplane",
-      "source_hash": "4a5b2b4317fa68c7c15445932ae000ad20ac585fd48a4259855cb0252b06fe2e",
-      "display_name_zh": "superplane｜一次性工程开源工厂",
-      "description_zh": "面向一次性工程的开源工厂。",
-      "generated_at": "2026-09-24T04:29:49.592970Z",
-      "provenance": "model_api"
-    },
-    {
       "repository_id": 980205160,
       "source_full_name": "enescingoz/awesome-n8n-templates",
       "source_hash": "b486cf2f105e503fe4efcc71448e3f077fcd236df07aeb1a22ca1f192b99b53f",
@@ -30835,15 +30826,6 @@
       "display_name_zh": "TeamClu｜AI Agent 桌面工作区",
       "description_zh": "TeamClu，一个 AI Agent 桌面工作区。",
       "generated_at": "2026-09-26T05:39:29.399495Z",
-      "provenance": "model_api"
-    },
-    {
-      "repository_id": 1184090452,
-      "source_full_name": "fallow-rs/fallow",
-      "source_hash": "13f03335188edf744e549158f333ebfcef8d4c65311c7644a5bbd1fde743134a",
-      "display_name_zh": "fallow｜TypeScript 与 JavaScript 代码库洞察",
-      "description_zh": "面向 TypeScript 和 JavaScript 的代码库洞察，从一张图中呈现健康度、复杂度热点、重复、架构边界、循环依赖、设计系统漂移和未使用代码。提供 CLI、GitHub Action、LSP、MCP 和 VS Code 支持。Rust 编写，MIT 许可。",
-      "generated_at": "2026-10-01T06:39:02.374651Z",
       "provenance": "model_api"
     },
     {
