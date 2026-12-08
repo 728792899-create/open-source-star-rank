@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-08T11:25:23.003837Z",
+  "generated_at": "2026-12-08T16:16:37.891253Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5172,
-    "localized_count": 4625,
-    "pending_count": 547,
+    "localized_count": 4623,
+    "pending_count": 549,
     "failed_count": 357,
-    "coverage_ratio": 0.894238
+    "coverage_ratio": 0.893852
   },
   "repositories": [
     {
@@ -22882,15 +22882,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 863835427,
-      "source_full_name": "fosrl/pangolin",
-      "source_hash": "c15bebdde1c5409f537d757086259cfaa882da5050982e22b3550bd7903c146d",
-      "display_name_zh": "pangolin｜网络与安全平台",
-      "description_zh": "现代网络与安全平台，为应用、基础设施和 AI 工作负载提供安全访问与连接。连接并保护你的用户。",
-      "generated_at": "2026-09-24T04:29:49.592970Z",
-      "provenance": "model_api"
-    },
-    {
       "repository_id": 864514982,
       "source_full_name": "dwrensha/Chess.lean",
       "source_hash": "5bf9ff8e20fddc37cfcf38df4622e33c59329bfec943b4351617823f4903aabe",
@@ -28252,15 +28243,6 @@
       "display_name_zh": "envcheck｜Rust CLI 环境文件检查工具",
       "description_zh": "envcheck 是一款基于 Rust 的快速现代 CLI 工具，用于 .env 文件的语法检查及与 Kubernetes、Terraform、Ansible 的同步。",
       "generated_at": "2026-07-19T17:30:28.788483Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 1124219907,
-      "source_full_name": "HKUDS/DeepTutor",
-      "source_hash": "ea7ca0fbe9c8d961ffafd14526b7e5c69f3d43094cafbf1cbeeeb7a04eea5639",
-      "display_name_zh": "DeepTutor｜终身个性化辅导系统",
-      "description_zh": "DeepTutor 提供终身个性化辅导服务。",
-      "generated_at": "2026-07-17T03:53:49.761324Z",
       "provenance": "github_models"
     },
     {
