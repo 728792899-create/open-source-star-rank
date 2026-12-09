@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-09T12:07:01.368843Z",
+  "generated_at": "2026-12-09T16:17:02.855491Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5172,
-    "localized_count": 4623,
-    "pending_count": 549,
+    "localized_count": 4618,
+    "pending_count": 554,
     "failed_count": 377,
-    "coverage_ratio": 0.893852
+    "coverage_ratio": 0.892885
   },
   "repositories": [
     {
@@ -16096,15 +16096,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 472486817,
-      "source_full_name": "mnaoumov/obsidian-custom-attachment-location",
-      "source_hash": "7bf49dbc3c8967638b9a51cd2a6592bb16930b0587185633fc08b6bd6093bf13",
-      "display_name_zh": "Obsidian 自定义附件位置",
-      "description_zh": "像 Typora 一样，用变量（$filename、$data 等）自定义附件保存位置。",
-      "generated_at": "2026-09-27T05:55:57.020638Z",
-      "provenance": "model_api"
-    },
-    {
       "repository_id": 473617687,
       "source_full_name": "nest/nest-gpu",
       "source_hash": "a0f979c02b8186ca3c468303869e03ed12927e34c7243fc1a2073dde1e09a2bf",
@@ -16210,15 +16201,6 @@
       "display_name_zh": "xenoblade｜Xenoblade JP 反编译",
       "description_zh": "Xenoblade（日版）游戏的反编译项目。",
       "generated_at": "2026-07-20T04:28:39.695110Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 479289739,
-      "source_full_name": "rerun-io/rerun",
-      "source_hash": "d424b60e9540bc252c7e4882876f26bcb70b2ebe1d3d16d4881fba02b4015936",
-      "display_name_zh": "rerun｜多模态机器人数据可视化工具",
-      "description_zh": "用于多模态机器人数据的可视化、查询和流式训练工具。",
-      "generated_at": "2026-07-20T18:28:18.246753Z",
       "provenance": "github_models"
     },
     {
@@ -20656,15 +20638,6 @@
       "display_name_zh": "OptiScaler｜支持 GPUs、DLSS2+、FSR2+、FSR、FG、DLSSG 和 FSR3 的图像放大工具",
       "description_zh": "OptiScaler 支持多种 GPU 的图像放大和帧生成技术，包括 DLSS2+、XeSS、FSR2+，并支持 DLSSG 到 FSR3 的转换。",
       "generated_at": "2026-07-20T04:28:39.695110Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 728981719,
-      "source_full_name": "conductor-oss/conductor",
-      "source_hash": "0123f04469bb5e0fd1ef94af3852089a4e3f3a776e5d4abd57ebf7ddce03bdba",
-      "display_name_zh": "conductor｜支持AI的事件驱动工作流引擎",
-      "description_zh": "事件驱动的工作流引擎，提供持久且高弹性的执行环境，支持应用和AI代理。",
-      "generated_at": "2026-07-18T00:14:53.937273Z",
       "provenance": "github_models"
     },
     {
@@ -29243,15 +29216,6 @@
       "description_zh": "现代优雅的网络流量可视化与分析仪表盘。",
       "generated_at": "2026-07-20T21:57:48.387086Z",
       "provenance": "github_models"
-    },
-    {
-      "repository_id": 1150816920,
-      "source_full_name": "htlin222/meta-pipe",
-      "source_hash": "775fe05fc5fec7bd8493a0a7a59e5d740ce47c01a5229c688aaa20176a506bdb",
-      "display_name_zh": "meta-pipe｜端到端元分析自动化",
-      "description_zh": "由 Claude Code 驱动的端到端元分析自动化：AI 辅助文献综述、筛选、提取、分析，以及面向系统综述和临床证据综合的稿件生成。",
-      "generated_at": "2026-09-27T05:55:57.020638Z",
-      "provenance": "model_api"
     },
     {
       "repository_id": 1151112252,
@@ -38377,15 +38341,6 @@
       "display_name_zh": "open-higgsfield｜图像与视频生成工作室",
       "description_zh": "图像和视频生成工作室：一个提示栏、各模型独立设置，所有完成的运行集中在一个画廊中。",
       "generated_at": "2026-09-25T05:32:45.254187Z",
-      "provenance": "model_api"
-    },
-    {
-      "repository_id": 1347015929,
-      "source_full_name": "aiming-lab/RSI-Exam",
-      "source_hash": "9f1c739ba2344873697ddfc8f9cbe21065335a53ef6b7b7e93c0270c6b001c89",
-      "display_name_zh": "RSI-Exam｜递归自我改进评测",
-      "description_zh": "RSI-Exam：在长周期、可执行研究任务上衡量递归自我改进 · Discord https://discord.gg/FBzhepyE",
-      "generated_at": "2026-09-27T05:55:57.020638Z",
       "provenance": "model_api"
     },
     {
