@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-10T14:57:26.848817Z",
+  "generated_at": "2026-12-10T16:17:01.779160Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5172,
-    "localized_count": 4618,
-    "pending_count": 554,
+    "localized_count": 4616,
+    "pending_count": 556,
     "failed_count": 396,
-    "coverage_ratio": 0.892885
+    "coverage_ratio": 0.892498
   },
   "repositories": [
     {
@@ -2179,15 +2179,6 @@
       "display_name_zh": "electron｜基于HTML和CSS的跨平台桌面应用框架electron",
       "description_zh": "electron：使用JavaScript、HTML和CSS构建跨平台桌面应用。",
       "generated_at": "2026-07-16T17:46:53.472669Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 9393759,
-      "source_full_name": "phaserjs/phaser",
-      "source_hash": "33125aaca5a2c263a7e61ab62ea85c433669a2e7d0002b7020f48f814591d01c",
-      "display_name_zh": "phaser｜HTML5 2D 游戏框架",
-      "description_zh": "用于制作桌面和移动网页 HTML5 游戏的免费快速 2D 游戏框架，支持 Canvas 和 WebGL 渲染。",
-      "generated_at": "2026-07-19T00:17:52.423389Z",
       "provenance": "github_models"
     },
     {
@@ -19748,15 +19739,6 @@
       "description_zh": "开源API平台，提供现代REST API客户端和优美的API文档，支持OpenAPI/Swagger。",
       "generated_at": "2026-07-20T18:28:18.246753Z",
       "provenance": "github_models"
-    },
-    {
-      "repository_id": 679343504,
-      "source_full_name": "topoteretes/cognee",
-      "source_hash": "6373cd93152bbc125e4d3b148b209c21b74b3fd449129cfbe627ba9efd01e3df",
-      "display_name_zh": "cognee｜开源 AI 记忆平台",
-      "description_zh": "cognee 是面向智能体的开源 AI 记忆平台，为 AI 智能体提供持久长期记忆，并可用小模型免费运行。",
-      "generated_at": "2026-09-29T06:19:55.816330Z",
-      "provenance": "model_api"
     },
     {
       "repository_id": 679366051,
