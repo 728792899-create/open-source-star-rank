@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-11T15:54:56.362111Z",
+  "generated_at": "2026-12-11T16:43:51.272592Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5172,
-    "localized_count": 4616,
-    "pending_count": 556,
+    "localized_count": 4611,
+    "pending_count": 561,
     "failed_count": 414,
-    "coverage_ratio": 0.892498
+    "coverage_ratio": 0.891531
   },
   "repositories": [
     {
@@ -15457,15 +15457,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 419661684,
-      "source_full_name": "DataTalksClub/data-engineering-zoomcamp",
-      "source_hash": "f0debf437aa2f41948bf4056697f04460fd6486893703aba542abfe07bf780fb",
-      "display_name_zh": "data-engineering-zoomcamp｜9周数据工程课程",
-      "description_zh": "Data Engineering Zoomcamp 是一门免费 9 周课程，讲解如何构建生产级数据管道。",
-      "generated_at": "2026-09-24T04:29:49.592970Z",
-      "provenance": "model_api"
-    },
-    {
       "repository_id": 419800251,
       "source_full_name": "wasi-master/charinfo",
       "source_hash": "3e261ae9c296782bd63b715937c8daa17affe1e24ab5c7abb55fae8e4731b54b",
@@ -23656,15 +23647,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 912559512,
-      "source_full_name": "simstudioai/sim",
-      "source_hash": "66deabc8f798ddeb0a78d72a2498062aad41e10989c9749a1958a0af2f39fc45",
-      "display_name_zh": "sim｜AI 智能体协作工作区",
-      "description_zh": "Sim 是用于构建、部署和监控 AI 智能体与工作流的协作工作区，已被 100,000+ 构建者使用。",
-      "generated_at": "2026-09-24T04:29:49.592970Z",
-      "provenance": "model_api"
-    },
-    {
       "repository_id": 913030762,
       "source_full_name": "vxcontrol/pentagi",
       "source_hash": "1e1d4dff06c7c1d1a2aa9f75933c7d2e56dec1f691bfebe6d8ba5d8bb4b52ccc",
@@ -26210,15 +26192,6 @@
       "description_zh": null,
       "generated_at": "2026-07-22T04:10:29.437713Z",
       "provenance": "github_models"
-    },
-    {
-      "repository_id": 1028492186,
-      "source_full_name": "eigent-ai/eigent",
-      "source_hash": "8ae2d0c930a26debdd5158e8b752f1173e6f317cc30072b1718af96af3834d65",
-      "display_name_zh": "eigent｜开源协作桌面应用",
-      "description_zh": "Eigent：开源协作桌面应用，Claude Cowork 与 Codex 的本地免费替代方案。",
-      "generated_at": "2026-09-25T05:32:45.254187Z",
-      "provenance": "model_api"
     },
     {
       "repository_id": 1028596386,
@@ -34042,15 +34015,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 1273144446,
-      "source_full_name": "R0b0To/VaultExplorer",
-      "source_hash": "aea9b59938f6215df7912c028c1a6507f353e7fa5f4e382bb8415b1b5eed83ea",
-      "display_name_zh": "VaultExplorer｜加密容器访问工具",
-      "description_zh": "Flutter Android 应用，用于访问 VeraCrypt、BitLocker、LUKS、Cryptomator、gocryptfs 和 CryFS 加密容器。",
-      "generated_at": "2026-09-27T05:55:57.020638Z",
-      "provenance": "model_api"
-    },
-    {
       "repository_id": 1273228703,
       "source_full_name": "huang-sir1/radiology-skills",
       "source_hash": "893e579d90b187cd36993ef617dbd475f8970167c374d7e68d87c450ddebdd5d",
@@ -37738,15 +37702,6 @@
       "display_name_zh": "Mars-Editor-APP｜Markdown 公众号排版工具",
       "description_zh": "Markdown 写作，一键转成公众号排版，可直接推送到草稿箱。支持 macOS、Windows 和 Linux 桌面应用。",
       "generated_at": "2026-09-27T05:55:57.020638Z",
-      "provenance": "model_api"
-    },
-    {
-      "repository_id": 1343834088,
-      "source_full_name": "haoxilin/cumcm-live-workflow-skill",
-      "source_hash": "d3612d05e91e3d686f62e7d3df6fb293ccde1e54b678b3a2f59f0d7ad2df603e",
-      "display_name_zh": "cumcm-live-workflow-skill｜CUMCM 数学建模全流程技能手册",
-      "description_zh": "CUMCM 数学建模竞赛全流程实战技能手册：读题自查、建模出图、LaTeX 论文、交叉审阅、填写 result 模板、AI 自查表终审与清理打包，含题意理解红线、数值严谨性守则、去 AIGC 特征清单、2026 AI 合规与 26 条自查终审框架。",
-      "generated_at": "2026-09-26T05:39:29.399495Z",
       "provenance": "model_api"
     },
     {
