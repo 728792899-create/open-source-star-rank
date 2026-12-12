@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-12T15:10:08.243895Z",
+  "generated_at": "2026-12-12T16:15:41.715717Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5172,
-    "localized_count": 4611,
-    "pending_count": 561,
+    "localized_count": 4610,
+    "pending_count": 562,
     "failed_count": 430,
-    "coverage_ratio": 0.891531
+    "coverage_ratio": 0.891338
   },
   "repositories": [
     {
@@ -28261,15 +28261,6 @@
       "display_name_zh": "SharpTS｜TypeScript 编译到 .NET IL",
       "description_zh": "将 TypeScript 编译为 .NET IL；并可在 TypeScript 中使用 .NET 类。",
       "generated_at": "2026-09-27T05:55:57.020638Z",
-      "provenance": "model_api"
-    },
-    {
-      "repository_id": 1127110039,
-      "source_full_name": "OthmanAdi/planning-with-files",
-      "source_hash": "3a41e260a20e06f636307894a89d3eb12c99851d4046b0b77bd03860c12fbb65",
-      "display_name_zh": "planning-with-files｜AI 编码智能体文件规划",
-      "description_zh": "面向 AI 编码智能体和长时任务的持久化文件规划。防崩溃的 markdown 计划，在 /clear 和压缩后可恢复会话，每轮重新注入以对抗上下文腐化，确定性完成门控。Manus 风格。可从 npm、Claude Code 插件市场或 npx skills 安装。支持 Codex、Cursor、OpenCode 等 60+ 智能体。",
-      "generated_at": "2026-09-24T04:29:49.592970Z",
       "provenance": "model_api"
     },
     {
