@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-13T13:57:28.264652Z",
+  "generated_at": "2026-12-13T16:15:58.312638Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5172,
-    "localized_count": 4610,
-    "pending_count": 562,
+    "localized_count": 4604,
+    "pending_count": 568,
     "failed_count": 449,
-    "coverage_ratio": 0.891338
+    "coverage_ratio": 0.890178
   },
   "repositories": [
     {
@@ -10783,15 +10783,6 @@
       "display_name_zh": "AD-Pentesting｜Active Directory 渗透测试工具",
       "description_zh": null,
       "generated_at": "2026-07-20T04:28:39.695110Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 176982014,
-      "source_full_name": "NVIDIA/Megatron-LM",
-      "source_hash": "a6011d3d1bf54febcf184e2dfa8d95bd0b9d2dde19b81d51af6c9e6e7fbc5a31",
-      "display_name_zh": "Megatron-LM｜大规模 Transformer 训练研究",
-      "description_zh": "Megatron-LM 是一个用于大规模训练 Transformer 模型的研究项目。",
-      "generated_at": "2026-07-20T18:28:18.246753Z",
       "provenance": "github_models"
     },
     {
@@ -22369,15 +22360,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 834082440,
-      "source_full_name": "daijro/camoufox",
-      "source_hash": "035a9fa58e41bd40c56f955570191fe4b95a22c034d2f85d203c553e45216d3a",
-      "display_name_zh": "camoufox｜反指纹浏览器",
-      "description_zh": "camoufox 是一款反指纹识别浏览器。",
-      "generated_at": "2026-07-17T03:53:49.761324Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 834966974,
       "source_full_name": "Pumpkin-MC/Pumpkin",
       "source_hash": "d5ded90713c1d9dd61fbb7a556d205c620f7e3e4add16c0b82280a9acbc86ad4",
@@ -27229,15 +27211,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 1084853233,
-      "source_full_name": "VoltAgent/awesome-agent-skills",
-      "source_hash": "33043dca4551c4eaf788e01d4ed1267efbc9b0598b05d6455d1f4c7e922401a3",
-      "display_name_zh": "awesome-agent-skills｜1000+ 智能体技能合集（含 CLI 支持）",
-      "description_zh": "收集了 1000 多个来自官方开发团队和社区的智能体技能，兼容 Claude Code、Codex、Gemini CLI、Cursor 等。",
-      "generated_at": "2026-07-16T05:19:11.000860Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 1085086903,
       "source_full_name": "EverMind-AI/EverOS",
       "source_hash": "5937ae99208cf3b51b712fdc787b28dfa29f24dd1456e67e24b9f894b671515d",
@@ -28945,15 +28918,6 @@
       "display_name_zh": "claude-scholar｜支持 CLI 的半自动学术研究助手",
       "description_zh": "支持 Claude Code、Codex CLI、Kimi Code CLI 和 OpenCode 的半自动学术研究助手，涵盖构思、编码、实验、写作和发表。",
       "generated_at": "2026-07-19T17:30:28.788483Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 1143312686,
-      "source_full_name": "Natively-AI-assistant/natively-cluely-ai-assistant",
-      "source_hash": "4c06183d72d6c507a89af9bae5a5d7039c354db1687052fa508260b691a02c1c",
-      "display_name_zh": "natively-cluely-ai-assistant｜Natively开源AI会议助理（含AI、RAG、BYOK）",
-      "description_zh": "Natively开源AI会议助理，支持实时转录、AI会议笔记、讲座录音、本地RAG、BYOK和隐身模式，替代Cluely等工具，本地运行无订阅无数据泄露。",
-      "generated_at": "2026-07-16T05:19:11.000860Z",
       "provenance": "github_models"
     },
     {
@@ -31492,15 +31456,6 @@
       "display_name_zh": "transcribe.cpp｜支持16+模型的语音转文本推理",
       "description_zh": "transcribe.cpp 提供基于 ggml 的语音转文本推理，支持 16+ 模型系列。",
       "generated_at": "2026-07-20T22:06:55.994311Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 1203777920,
-      "source_full_name": "xbtlin/ai-berkshire",
-      "source_hash": "f5df6353b018326e76176dea30dcd2a3cacda70e20bb58f223727fb90cb99d6b",
-      "display_name_zh": "ai-berkshire｜AI时代价值投资研究框架",
-      "description_zh": "基于Claude Code和Codex的AI时代价值投资研究框架，融合4位大师方法论和多智能体并行分析。",
-      "generated_at": "2026-07-19T07:03:48.394229Z",
       "provenance": "github_models"
     },
     {
@@ -37369,15 +37324,6 @@
       "display_name_zh": "omarchy-plugin-marketplace｜社区插件市场",
       "description_zh": "由社区策划的 Omarchy 插件市场。",
       "generated_at": "2026-09-26T05:39:29.399495Z",
-      "provenance": "model_api"
-    },
-    {
-      "repository_id": 1322798245,
-      "source_full_name": "cristicretu/diri",
-      "source_hash": "b91ddecf6837b6de82745c613dfd8cf55e63ee6ee97fe37a0791b05c0247de06",
-      "display_name_zh": "diri｜编码智能体协作工具",
-      "description_zh": "与编码智能体协作的方式：可并行运行五十个智能体，让它们互相派生，并在同一处审查所有内容。",
-      "generated_at": "2026-10-02T06:22:28.460057Z",
       "provenance": "model_api"
     },
     {
