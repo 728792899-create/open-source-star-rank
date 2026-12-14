@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-14T16:19:55.104922Z",
+  "generated_at": "2026-12-14T16:47:53.309293Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5172,
-    "localized_count": 4600,
-    "pending_count": 572,
+    "localized_count": 4598,
+    "pending_count": 574,
     "failed_count": 465,
-    "coverage_ratio": 0.889404
+    "coverage_ratio": 0.889018
   },
   "repositories": [
     {
@@ -2524,15 +2524,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 12791642,
-      "source_full_name": "BVLC/caffe",
-      "source_hash": "a37b5911c186302f2516212d865392e7d7a76f886b5a93d21ed3d30a7952f7fd",
-      "display_name_zh": "caffe｜深度学习框架",
-      "description_zh": "快速的深度学习开源框架",
-      "generated_at": "2026-07-18T05:26:34.961229Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 12888993,
       "source_full_name": "home-assistant/core",
       "source_hash": "41a0273ae2b7f04723b22ec9381c48075be62abf9ff23ca9d237575d9269dfb4",
@@ -3880,15 +3871,6 @@
       "display_name_zh": "material-design-icons｜Google Material Design图标",
       "description_zh": "Google提供的Material Design图标集（Material Symbols）。",
       "generated_at": "2026-07-19T00:17:52.423389Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 24976755,
-      "source_full_name": "hankcs/HanLP",
-      "source_hash": "4ebca2693f86c3124a2f52f79d48a0007951b93aeb00d5ae434993360d0b6af2",
-      "display_name_zh": "HanLP｜中文自然语言处理工具包",
-      "description_zh": "HanLP提供中文分词、词性标注、命名实体识别、句法分析、语义分析、文本分类等多种自然语言处理功能。",
-      "generated_at": "2026-07-27T05:43:53.312983Z",
       "provenance": "github_models"
     },
     {
