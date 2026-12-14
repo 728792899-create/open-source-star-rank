@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-14T15:00:51.257166Z",
+  "generated_at": "2026-12-14T16:19:55.104922Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5172,
-    "localized_count": 4604,
-    "pending_count": 568,
+    "localized_count": 4600,
+    "pending_count": 572,
     "failed_count": 465,
-    "coverage_ratio": 0.890178
+    "coverage_ratio": 0.889404
   },
   "repositories": [
     {
@@ -14581,15 +14581,6 @@
       "display_name_zh": "searxng｜互联网元搜索引擎",
       "description_zh": "searxng 是一款免费互联网元搜索引擎，聚合多个搜索服务和数据库的结果，且不跟踪用户。",
       "generated_at": "2026-07-17T00:57:38.909807Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 357362803,
-      "source_full_name": "freemocap/freemocap",
-      "source_hash": "d5da80911ecd85cc7ded68ccdf09a9f8f7c1a6785f47b227fcf18486355a685e",
-      "display_name_zh": "freemocap｜免费动作捕捉工具",
-      "description_zh": "面向所有人的免费动作捕捉工具",
-      "generated_at": "2026-07-20T21:57:48.387086Z",
       "provenance": "github_models"
     },
     {
@@ -38281,15 +38272,6 @@
       "provenance": "model_api"
     },
     {
-      "repository_id": 1347599898,
-      "source_full_name": "ArasTey/ArasClient",
-      "source_hash": "9f906f76c2d1bfcbd70d7cd0975d6b26b2dd5c13983158316f6bce1c03b55352",
-      "display_name_zh": "ArasClient｜Android VPN 客户端",
-      "description_zh": "一款现代、快速的 Android VPN 客户端，支持加密的 .arasc 配置分享、Smart Connect、订阅流量与公告。",
-      "generated_at": "2026-10-16T05:13:26.992743Z",
-      "provenance": "model_api"
-    },
-    {
       "repository_id": 1347713438,
       "source_full_name": "0xBakeer/qwen38-flash-next-spark",
       "source_hash": "2c3b478717d81faf1526e790244a1577a09692f57eba4a5a22d07ee03bfb05cb",
@@ -38980,15 +38962,6 @@
       "display_name_zh": "Wonder-Pill｜逆向假设思维导图技能",
       "description_zh": "一个 Claude 技能，将头脑风暴转化为逆向假设的交互式思维导图——不给答案、不排名，只提供启发。",
       "generated_at": "2026-09-27T05:55:57.020638Z",
-      "provenance": "model_api"
-    },
-    {
-      "repository_id": 1352664466,
-      "source_full_name": "Kizzuwatnaa/DLSS5-Autopilot",
-      "source_hash": "54ce019ac3788ec589059dd2dfe689b4f107814fb96fd86145e045eb9bbf4b33",
-      "display_name_zh": "DLSS5-Autopilot｜DLSS 5 自动配置工具",
-      "description_zh": "为从未支持 DLSS 5 神经渲染的游戏加入该功能，并将游戏自带的 DLSS 升级到最新版本，涵盖超分辨率、光线重建和帧生成。扫描游戏库后选择八条路线之一，运行时从发布方获取各部分，并报告结果。单个 exe，无需管理员权限；卸载后恢复游戏原状。",
-      "generated_at": "2026-09-26T05:39:29.399495Z",
       "provenance": "model_api"
     },
     {
@@ -41041,15 +41014,6 @@
       "display_name_zh": "jev-review｜本地优先 MCP 代码质量审查插件",
       "description_zh": "由 Jev 驱动的本地优先 MCP 插件，让 AI 编码代理持续进行软件质量审查。",
       "generated_at": "2026-09-26T05:39:29.399495Z",
-      "provenance": "model_api"
-    },
-    {
-      "repository_id": 1373993338,
-      "source_full_name": "ethanplusai/codex-on-crack",
-      "source_hash": "ca1150c49df6b60f719b64cd06252104efcc678f5cfc90aaaa0b3ee69485d6ec",
-      "display_name_zh": "codex-on-crack｜Codex 多模型协调",
-      "description_zh": "从 Codex 协调你的模型：跨工作区进行规划、委派、使用宿主工具并审查工作。前身为 Astra Flash Orchestrator。",
-      "generated_at": "2026-10-04T06:28:42.337679Z",
       "provenance": "model_api"
     },
     {
