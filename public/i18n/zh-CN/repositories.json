@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-14T16:47:53.309293Z",
+  "generated_at": "2026-12-15T16:16:25.784314Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5172,
-    "localized_count": 4598,
-    "pending_count": 574,
+    "localized_count": 4595,
+    "pending_count": 577,
     "failed_count": 465,
-    "coverage_ratio": 0.889018
+    "coverage_ratio": 0.888438
   },
   "repositories": [
     {
@@ -24844,15 +24844,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 965415649,
-      "source_full_name": "openai/codex",
-      "source_hash": "aaf1cd7bbf534f14cf9fd449f8ddba592db52bde71a80c98b203d64f196cf625",
-      "display_name_zh": "codex｜轻量级终端代码代理",
-      "description_zh": "codex 是一个轻量级的终端代码智能代理。",
-      "generated_at": "2026-07-16T05:19:11.000860Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 965453197,
       "source_full_name": "EasyNavigation/EasyNavigation",
       "source_hash": "ac81f01ebef2f9e8dfc8bbc1d2e4fc3434226354a6671cfb8200b855644305a8",
@@ -26939,15 +26930,6 @@
       "description_zh": "支持复杂表格、表单和手写内容的 OCR 模型，具备完整布局识别能力。",
       "generated_at": "2026-07-20T21:57:48.387086Z",
       "provenance": "github_models"
-    },
-    {
-      "repository_id": 1072945981,
-      "source_full_name": "spec-kitty/spec-kitty",
-      "source_hash": "7e3fc7e5a15e856299b68825f71940eb741079d00417b29647d2f9bdaa5e2ef0",
-      "display_name_zh": "spec-kitty｜规范驱动开发治理",
-      "description_zh": "带组织治理的规范驱动开发。规范告诉 AI 智能体构建什么，Charter 治理它们如何构建。为 AI 编码智能体和运行框架提供 Git 原生任务、可执行工作流和一致的工程标准。",
-      "generated_at": "2026-10-01T06:39:02.374651Z",
-      "provenance": "model_api"
     },
     {
       "repository_id": 1073214662,
@@ -30475,15 +30457,6 @@
       "display_name_zh": "kunchenguid｜treehouse 工作树管理工具",
       "description_zh": "无需直接管理工作树的工作树管理工具。",
       "generated_at": "2026-07-21T19:32:19.354346Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 1182081931,
-      "source_full_name": "Egonex-AI/Understand-Anything",
-      "source_hash": "574fd6291e1ff8fad02496765448ac20ef61dcfd50b85a28e7c69d9ec9b43c3f",
-      "display_name_zh": "Understand-Anything｜支持CLI的交互式知识图谱生成",
-      "description_zh": "将任意代码转换为可交互的知识图谱，支持探索、搜索和提问，兼容Claude Code、Codex、Cursor、Copilot、Gemini CLI等。",
-      "generated_at": "2026-07-17T03:53:49.761324Z",
       "provenance": "github_models"
     },
     {
