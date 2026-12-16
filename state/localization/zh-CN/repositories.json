@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-16T11:58:54.409457Z",
+  "generated_at": "2026-12-16T16:18:59.546283Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5172,
-    "localized_count": 4595,
-    "pending_count": 577,
+    "localized_count": 4594,
+    "pending_count": 578,
     "failed_count": 497,
-    "coverage_ratio": 0.888438
+    "coverage_ratio": 0.888244
   },
   "repositories": [
     {
@@ -38881,15 +38881,6 @@
       "display_name_zh": "NoGraphicsAPI｜极简图形 API",
       "description_zh": "极简图形 API，构建于最新 Vulkan 扩展之上，尽可能贴近我的“No Graphics API”博客文章和 SIGGRAPH 演讲。",
       "generated_at": "2026-09-25T05:32:45.254187Z",
-      "provenance": "model_api"
-    },
-    {
-      "repository_id": 1352547997,
-      "source_full_name": "fitchmultz/pi-posthorse",
-      "source_hash": "af9862bb891ca587202510bbf72fa5a43dda32f65a169b86535a99ba2d903e5f",
-      "display_name_zh": "pi-posthorse｜Pi 编码智能体上下文滚动工具",
-      "description_zh": "Posthorse：全新上下文，同一旅程。为 Pi 编码智能体（官方 Pi 1.0+ 或 fitchmultz/pi 分支）提供无摘要上下文滚动，并支持持久笔记与历史恢复。",
-      "generated_at": "2026-10-06T06:57:21.125643Z",
       "provenance": "model_api"
     },
     {
