@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-17T06:44:37.004416Z",
+  "generated_at": "2026-12-17T16:16:39.118973Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5172,
-    "localized_count": 4594,
-    "pending_count": 578,
+    "localized_count": 4593,
+    "pending_count": 579,
     "failed_count": 510,
-    "coverage_ratio": 0.888244
+    "coverage_ratio": 0.888051
   },
   "repositories": [
     {
@@ -27713,15 +27713,6 @@
       "description_zh": "面向 Android 爱好者的必备工具和模块",
       "generated_at": "2026-07-20T21:57:48.387086Z",
       "provenance": "github_models"
-    },
-    {
-      "repository_id": 1110874991,
-      "source_full_name": "ENTERPILOT/GoModel",
-      "source_hash": "3070eb4cb841f0b09552dcb9feafacdc31af34018ad1dc9152a058fb93186b46",
-      "display_name_zh": "GoModel｜Go 编写的 AI 网关与控制平面",
-      "description_zh": "用 Go 编写的 AI 网关、AI 控制平面与 AI 代理，提供兼容 OpenAI 和 Anthropic 的统一 API，支持 OpenAI、Anthropic、Gemini、Groq、xAI、Ollama、vLLM 等，是具备可观测性、护栏、流式传输、成本追踪、智能路由、粘性会话、故障转移、实时日志与用量统计的 LiteLLM 替代方案，可用于生产环境。",
-      "generated_at": "2026-09-26T05:39:29.399495Z",
-      "provenance": "model_api"
     },
     {
       "repository_id": 1110932933,

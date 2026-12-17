@@ -2,9 +2,10 @@
   "schema_version": "1.4.0",
   "status": "ready",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-16T16:02:35Z",
-  "latest_date": "2026-12-16",
+  "updated_at": "2026-12-17T16:02:20Z",
+  "latest_date": "2026-12-17",
   "available_dates": [
+    "2026-12-17",
     "2026-12-16",
     "2026-12-15",
     "2026-12-14",
@@ -117,10 +118,10 @@
       "recent_active": 500,
       "established_active": 500
     },
-    "unique_discovered_count": 1849,
-    "candidate_added_count": 100,
-    "candidate_removed_count": 100,
-    "api_request_count": 1685,
+    "unique_discovered_count": 1868,
+    "candidate_added_count": 92,
+    "candidate_removed_count": 92,
+    "api_request_count": 1690,
     "api_retry_count": 0,
     "snapshot_expected_count": 2000,
     "snapshot_complete_count": 2000,
@@ -130,12 +131,12 @@
     "target_local_time": "00:20",
     "valid_window_start": "00:00",
     "valid_window_end": "03:00",
-    "latest_snapshot_at": "2026-12-16T16:02:35Z",
+    "latest_snapshot_at": "2026-12-17T16:02:20Z",
     "latest_snapshot_valid": true,
     "latest_snapshot_reason": "within_window",
-    "latest_valid_snapshot_at": "2026-12-16T16:02:35Z",
+    "latest_valid_snapshot_at": "2026-12-17T16:02:20Z",
     "consecutive_valid_snapshots": 2,
-    "next_scheduled_at": "2026-12-18T00:20:00+08:00",
+    "next_scheduled_at": "2026-12-19T00:20:00+08:00",
     "expected_first_ranking_at": null,
     "period_progress": {
       "7d": {
@@ -150,8 +151,9 @@
   },
   "periods": {
     "7d": {
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-17",
       "available_dates": [
+        "2026-12-17",
         "2026-12-16",
         "2026-12-15",
         "2026-12-14",
@@ -225,8 +227,9 @@
       ]
     },
     "30d": {
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-17",
       "available_dates": [
+        "2026-12-17",
         "2026-12-16",
         "2026-12-15",
         "2026-12-14",
