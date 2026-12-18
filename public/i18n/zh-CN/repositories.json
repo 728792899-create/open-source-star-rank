@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-18T05:59:26.429191Z",
+  "generated_at": "2026-12-18T16:16:47.447429Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5172,
-    "localized_count": 4593,
-    "pending_count": 579,
+    "localized_count": 4590,
+    "pending_count": 582,
     "failed_count": 524,
-    "coverage_ratio": 0.888051
+    "coverage_ratio": 0.887471
   },
   "repositories": [
     {
@@ -17617,15 +17617,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 575865240,
-      "source_full_name": "AstrBotDevs/AstrBot",
-      "source_hash": "e840d673b79723d2657c40dbb48349995c1a0057ed252af04c9b8a9937bb9470",
-      "display_name_zh": "AstrBot｜集成 IM 和 LLMs 的 AI 代理助手",
-      "description_zh": "集成多种 IM 平台、LLMs 和插件的 AI 代理助手与开发框架。",
-      "generated_at": "2026-07-19T04:16:17.702546Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 576214961,
       "source_full_name": "CodeWorksCreativeHub/mLauncher",
       "source_hash": "c7855e8b478cccaf4776835b3f6e6be3b085d5bbb263c78fac460b9fb625a36b",
@@ -25668,15 +25659,6 @@
       "source_hash": "7fc391b13bd2ba6fdc78c21efa10d26020a30c60f2efb98abe4a2b41f83bcfc9",
       "display_name_zh": "claudecodeui｜CLI 和 GUI 管理界面",
       "description_zh": "CloudCLI（又名 Claude Code UI）是一个免费开源的网页界面/图形界面，支持在移动端和网页上管理 Claude Code 会话和项目。",
-      "generated_at": "2026-07-21T00:56:52.153188Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 1008713177,
-      "source_full_name": "QwenLM/qwen-code",
-      "source_hash": "d2edb6aa8be2aa29a8ab5519a98f4a5f82e3e862a058a1e1a6d0928490bf3000",
-      "display_name_zh": "qwen-code｜终端 AI 编码代理",
-      "description_zh": "一个开源的终端内 AI 编码代理。",
       "generated_at": "2026-07-21T00:56:52.153188Z",
       "provenance": "github_models"
     },
@@ -39132,15 +39114,6 @@
       "source_hash": "1580cf7d23e4a39bd2b32070f1500b3d9835fee8035bd5b03ecc7790939da06d",
       "display_name_zh": "papergraph-mcp｜数学论文阅读地图 MCP",
       "description_zh": "PaperGraph MCP 将数学论文转化为面向 AI 智能体的、有证据依据的阅读地图：提取结果、追溯证明证据、规划阅读顺序，并在不猜测的前提下审查外部依赖。",
-      "generated_at": "2026-09-26T05:39:29.399495Z",
-      "provenance": "model_api"
-    },
-    {
-      "repository_id": 1354411229,
-      "source_full_name": "AlayaLab/WorldSculpt",
-      "source_hash": "2f20c3881935b4fc373e520287f35946893183bb59d01c099cad97a5e4117208",
-      "display_name_zh": "WorldSculpt｜从接地视频生成组合世界",
-      "description_zh": "WorldSculpt 的官方实现：从接地视频生成组合式世界。",
       "generated_at": "2026-09-26T05:39:29.399495Z",
       "provenance": "model_api"
     },
