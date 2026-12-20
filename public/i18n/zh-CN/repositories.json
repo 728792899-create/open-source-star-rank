@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-20T05:46:08.502650Z",
+  "generated_at": "2026-12-20T16:32:43.875739Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5172,
-    "localized_count": 4590,
-    "pending_count": 582,
+    "localized_count": 4588,
+    "pending_count": 584,
     "failed_count": 554,
-    "coverage_ratio": 0.887471
+    "coverage_ratio": 0.887084
   },
   "repositories": [
     {
@@ -4873,15 +4873,6 @@
       "provenance": "model_api"
     },
     {
-      "repository_id": 37751280,
-      "source_full_name": "dborth/vbagx",
-      "source_hash": "74597ca7a9cd2836702565e3477d2f2df6abc224726564ec529558ad90ba03e8",
-      "display_name_zh": "vbagx｜GB/GBC/GBA 模拟器",
-      "description_zh": "Visual Boy Advance GX——适用于 GameCube、Wii 和 Wii U 的 GB/GBC/GBA 模拟器。",
-      "generated_at": "2026-09-30T06:05:05.752395Z",
-      "provenance": "model_api"
-    },
-    {
       "repository_id": 37894770,
       "source_full_name": "lebronhkh/mysqlyunwei",
       "source_hash": "7fdc0f02efeab8fb5d4286cb87d2bf716c71ee018833f29171d94dcb33785176",
@@ -9416,15 +9407,6 @@
       "description_zh": "uno 是开源平台，可用单一 C#/XAML 代码库构建跨平台原生移动、Web、桌面和嵌入式应用，支持任意 IDE/CLI、热重载、可视化设计器、MCPs 和面向现代 .NET 工作流的技能，NuGet 下载量超 2 亿。",
       "generated_at": "2026-09-25T05:32:45.254187Z",
       "provenance": "model_api"
-    },
-    {
-      "repository_id": 132464395,
-      "source_full_name": "Snailclimb/JavaGuide",
-      "source_hash": "b90f305a67aa5ef61f1e263e4ae268722b2654267788397a2856d45de5cdecc2",
-      "display_name_zh": "JavaGuide｜Java 面试与后端指南",
-      "description_zh": "JavaGuide 提供 Java 面试及后端通用面试指南，涵盖计算机基础、数据库、分布式、高并发、系统设计及 AI 应用开发。",
-      "generated_at": "2026-07-18T05:26:34.961229Z",
-      "provenance": "github_models"
     },
     {
       "repository_id": 132750724,
