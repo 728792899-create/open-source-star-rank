@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-21T06:33:19.358472Z",
+  "generated_at": "2026-12-21T08:17:40.962208Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
-    "eligible_count": 5172,
-    "localized_count": 4588,
-    "pending_count": 584,
+    "eligible_count": 5171,
+    "localized_count": 4582,
+    "pending_count": 589,
     "failed_count": 566,
-    "coverage_ratio": 0.887084
+    "coverage_ratio": 0.886096
   },
   "repositories": [
     {
@@ -1426,15 +1426,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 4279682,
-      "source_full_name": "fish-shell/fish-shell",
-      "source_hash": "5bf8a2c2727608cf1ef5230d1baac9886f3ac93606a338f11c3dde2317415f58",
-      "display_name_zh": "fish-shell｜命令行Shell",
-      "description_zh": "用户友好的命令行Shell",
-      "generated_at": "2026-07-19T00:17:52.423389Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 4311796,
       "source_full_name": "adam-p/markdown-here",
       "source_hash": "7e0e9607f262be887f641fd422fd2c13a0fae344af7346617ecaea2e5a41e92d",
@@ -2026,15 +2017,6 @@
       "display_name_zh": "Anki-Android｜AnkiDroid记忆卡片应用",
       "description_zh": "AnkiDroid：Android平台上的Anki记忆卡片应用。",
       "generated_at": "2026-07-16T17:46:53.472669Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 7741856,
-      "source_full_name": "pixijs/pixijs",
-      "source_hash": "56e31d7696406b246c4c9b31d0bc09f006899539c6f95dfef60a08dedbf94eb4",
-      "display_name_zh": "pixijs｜HTML5 2D WebGL渲染引擎",
-      "description_zh": "HTML5创作引擎，提供快速灵活的2D WebGL渲染器",
-      "generated_at": "2026-07-19T00:17:52.423389Z",
       "provenance": "github_models"
     },
     {
@@ -7744,15 +7726,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 89247811,
-      "source_full_name": "CMU-Perceptual-Computing-Lab/openpose",
-      "source_hash": "7de0f4f5662e905114210d160a5b0c717359740ec7cfed24e7f6f344a338405b",
-      "display_name_zh": "openpose｜实时多人关键点检测库",
-      "description_zh": "实时多人身体、面部、手部和脚部关键点检测库",
-      "generated_at": "2026-07-18T05:26:34.961229Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 89738953,
       "source_full_name": "AMReX-Codes/amrex",
       "source_hash": "b8c75dd1a402e3bc5d30581422a0bc63058cf73b83e02b156206748024280102",
@@ -11290,15 +11263,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 196813750,
-      "source_full_name": "Light-City/CPlusPlusThings",
-      "source_hash": "1db0ae4798749135d45f84285da88252a0fe9a3d5e0fae90a870e91700792cf1",
-      "display_name_zh": "CPlusPlusThings｜C++那些事",
-      "description_zh": "C++ 相关知识和内容的集合。",
-      "generated_at": "2026-07-19T04:16:17.702546Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 197261780,
       "source_full_name": "bee-san/Ciphey",
       "source_hash": "d3d4a979553ff831cb3a56f795b126e609689ae3b092707b7573473d615a2755",
@@ -13954,15 +13918,6 @@
       "provenance": "model_api"
     },
     {
-      "repository_id": 321960447,
-      "source_full_name": "openai/CLIP",
-      "source_hash": "d0a3cdb45ba6174ced49733513880eee0e25afdb4e783af2518e0e7f6c8ff392",
-      "display_name_zh": "CLIP｜对比语言-图像预训练模型",
-      "description_zh": "CLIP（对比语言-图像预训练）模型，预测给定图像的最相关文本片段。",
-      "generated_at": "2026-07-19T04:16:17.702546Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 322484700,
       "source_full_name": "jj-vcs/jj",
       "source_hash": "071d2f5cd9e9ac6ec6abe67f8c1fd08fdfd08d0957e9277872e27af2d83701db",
@@ -15148,15 +15103,6 @@
       "display_name_zh": "sour｜网页版Sauerbraten游戏",
       "description_zh": "基于网页的Sauerbraten游戏。",
       "generated_at": "2026-07-20T04:28:39.695110Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 396569538,
-      "source_full_name": "khoj-ai/khoj",
-      "source_hash": "d320d3cd293b7524bd29097df8db17b74f7689d30240372f5203d50139f49a10",
-      "display_name_zh": "khoj｜自托管 AI 第二大脑与 LLM 平台",
-      "description_zh": "您的 AI 第二大脑，支持自托管，可从网络或文档获取答案，构建自定义代理，调度自动化，支持多种在线或本地大型语言模型（LLM）。",
-      "generated_at": "2026-07-18T00:14:53.937273Z",
       "provenance": "github_models"
     },
     {
