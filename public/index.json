@@ -2,9 +2,10 @@
   "schema_version": "1.4.0",
   "status": "ready",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-20T16:16:53Z",
-  "latest_date": "2026-12-20",
+  "updated_at": "2026-12-21T16:02:35Z",
+  "latest_date": "2026-12-21",
   "available_dates": [
+    "2026-12-21",
     "2026-12-20",
     "2026-12-19",
     "2026-12-18",
@@ -121,11 +122,11 @@
       "recent_active": 500,
       "established_active": 500
     },
-    "unique_discovered_count": 1880,
-    "candidate_added_count": 2,
-    "candidate_removed_count": 2,
-    "api_request_count": 1693,
-    "api_retry_count": 0,
+    "unique_discovered_count": 1872,
+    "candidate_added_count": 1,
+    "candidate_removed_count": 1,
+    "api_request_count": 1706,
+    "api_retry_count": 1,
     "snapshot_expected_count": 2000,
     "snapshot_complete_count": 2000,
     "snapshot_completeness": 1.0
@@ -134,12 +135,12 @@
     "target_local_time": "00:20",
     "valid_window_start": "00:00",
     "valid_window_end": "03:00",
-    "latest_snapshot_at": "2026-12-20T16:16:53Z",
+    "latest_snapshot_at": "2026-12-21T16:02:35Z",
     "latest_snapshot_valid": true,
     "latest_snapshot_reason": "within_window",
-    "latest_valid_snapshot_at": "2026-12-20T16:16:53Z",
+    "latest_valid_snapshot_at": "2026-12-21T16:02:35Z",
     "consecutive_valid_snapshots": 2,
-    "next_scheduled_at": "2026-12-22T00:20:00+08:00",
+    "next_scheduled_at": "2026-12-23T00:20:00+08:00",
     "expected_first_ranking_at": null,
     "period_progress": {
       "7d": {
@@ -154,8 +155,9 @@
   },
   "periods": {
     "7d": {
-      "latest_date": "2026-12-20",
+      "latest_date": "2026-12-21",
       "available_dates": [
+        "2026-12-21",
         "2026-12-20",
         "2026-12-19",
         "2026-12-18",
@@ -233,8 +235,9 @@
       ]
     },
     "30d": {
-      "latest_date": "2026-12-20",
+      "latest_date": "2026-12-21",
       "available_dates": [
+        "2026-12-21",
         "2026-12-20",
         "2026-12-19",
         "2026-12-18",
