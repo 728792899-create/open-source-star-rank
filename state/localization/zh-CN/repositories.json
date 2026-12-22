@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-22T07:08:08.878016Z",
+  "generated_at": "2026-12-22T16:19:03.043768Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5171,
-    "localized_count": 4582,
-    "pending_count": 589,
+    "localized_count": 4580,
+    "pending_count": 591,
     "failed_count": 580,
-    "coverage_ratio": 0.886096
+    "coverage_ratio": 0.885709
   },
   "repositories": [
     {
@@ -281,15 +281,6 @@
       "description_zh": "socket.io 提供跨平台的双向低延迟通信。",
       "generated_at": "2026-07-18T05:26:34.961229Z",
       "provenance": "github_models"
-    },
-    {
-      "repository_id": 569041,
-      "source_full_name": "curl/curl",
-      "source_hash": "d242d07b9ab3dc9ece3f3d837d0616aa6ee6e7fe87d6d556de2dc5cc73073c21",
-      "display_name_zh": "curl｜URL 数据传输命令行工具与库",
-      "description_zh": "一款命令行工具与库，支持通过 URL 语法传输数据，涵盖 DICT、FILE、FTP、FTPS、GOPHER、GOPHERS、HTTP、HTTPS、IMAP、IMAPS、LDAP、LDAPS、MQTT、MQTTS、POP3、POP3S、RTSP、SCP、SFTP、SMTP、SMTPS、TELNET、TFTP、WS 和 WSS 等协议；libcurl 提供众多强大功能。",
-      "generated_at": "2026-10-16T05:13:26.992743Z",
-      "provenance": "model_api"
     },
     {
       "repository_id": 571770,
@@ -19567,15 +19558,6 @@
       "display_name_zh": "YimMenuV2｜GTA 5 实验性菜单",
       "description_zh": "GTA 5 的实验性菜单增强工具。",
       "generated_at": "2026-07-18T00:14:53.937273Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 678526156,
-      "source_full_name": "marimo-team/marimo",
-      "source_hash": "160d12e77c77800ee4f75fd82842d4443c40e701fe6b2e17b9512a3867097c7b",
-      "display_name_zh": "marimo｜支持SQL和AI的Python笔记本",
-      "description_zh": "Python响应式笔记本，支持SQL查询、脚本执行、应用部署及版本管理，内置AI原生编辑器。",
-      "generated_at": "2026-07-20T18:28:18.246753Z",
       "provenance": "github_models"
     },
     {
