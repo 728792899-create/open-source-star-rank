@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-23T06:41:40.463508Z",
+  "generated_at": "2026-12-23T16:20:01.312688Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5171,
-    "localized_count": 4580,
-    "pending_count": 591,
+    "localized_count": 4575,
+    "pending_count": 596,
     "failed_count": 591,
-    "coverage_ratio": 0.885709
+    "coverage_ratio": 0.884742
   },
   "repositories": [
     {
@@ -8389,15 +8389,6 @@
       "display_name_zh": "podman｜OCI 容器与 Pod 管理工具",
       "description_zh": "podman｜管理 OCI 容器和 Pod 的工具",
       "generated_at": "2026-07-18T05:26:34.961229Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 109451092,
-      "source_full_name": "siderolabs/talos",
-      "source_hash": "9f1774b3b86a1dc828c6f08b0901217c1325fe55e9235e9c80ad36d16699da0d",
-      "display_name_zh": "talos｜面向 Kubernetes 的现代 Linux 发行版",
-      "description_zh": "Talos Linux 是为 Kubernetes 构建的现代 Linux 发行版。",
-      "generated_at": "2026-07-17T00:57:38.909807Z",
       "provenance": "github_models"
     },
     {
@@ -19444,15 +19435,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 673412924,
-      "source_full_name": "modelscope/ms-swift",
-      "source_hash": "d82d8761ecbc7f0a2fdfaa84abca14e5f82d93cf9de1ddf56e141125322fe890",
-      "display_name_zh": "ms-swift｜大模型微调框架",
-      "description_zh": "支持用 PEFT 或全参数方式对 600+ LLMs（Qwen3.8、DeepSeek-V4、GLM-5.1、InternLM3、Llama4 等）和 300+ MLLMs（Qwen3-VL、Qwen3-Omni、InternVL3.5、Ovis2.5、GLM5.3、Gemma4、Llava、Phi4 等）进行 CPT/SFT/DPO/GRPO（AAAI 2025）。",
-      "generated_at": "2026-09-25T05:32:45.254187Z",
-      "provenance": "model_api"
-    },
-    {
       "repository_id": 673673512,
       "source_full_name": "skarstensen/Godot-CYOA-template",
       "source_hash": "77ca0a4717fc3768d823be224f9f4603ba6009d5cd21578b28ac29c7f285075f",
@@ -20099,15 +20081,6 @@
       "description_zh": "基于AI的图片和视频硬字幕及文本水印去除工具，支持无损分辨率生成，无需第三方API，本地实现。",
       "generated_at": "2026-07-19T07:03:48.394229Z",
       "provenance": "github_models"
-    },
-    {
-      "repository_id": 709619834,
-      "source_full_name": "ShizCalev/MGSHDFix",
-      "source_hash": "af1852031914cbdea9956498663da723b30c521e725e7d8e0455c325f2558ad0",
-      "display_name_zh": "MGSHDFix｜合金装备大师合集修复补丁",
-      "description_zh": "一个修复补丁，为 Metal Gear Solid Master Collection 恢复损坏的视觉效果、修复原版游戏崩溃、添加自定义分辨率等。",
-      "generated_at": "2026-09-26T05:39:29.399495Z",
-      "provenance": "model_api"
     },
     {
       "repository_id": 709705698,
@@ -20961,15 +20934,6 @@
       "source_hash": "b64715c8e4ee31d5924a55b4a180c562b3e0b2dcd9a04e6f5b78c11ea2f9542d",
       "display_name_zh": "base-ui｜无样式 UI 组件库",
       "description_zh": "base-ui 提供无样式的 UI 组件，用于构建无障碍网页应用和设计系统。",
-      "generated_at": "2026-07-21T00:56:52.153188Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 762304524,
-      "source_full_name": "ComposioHQ/composio",
-      "source_hash": "b75720ea58b64171ce711bab1b50172cffdac02fd42dd659165d3c322a964c85",
-      "display_name_zh": "composio｜支持 1000+ 工具包的 AI 代理构建平台",
-      "description_zh": "composio 支持 1000+ 工具包，提供工具搜索、上下文管理、认证及沙箱工作台，助力构建将意图转化为行动的 AI 代理。",
       "generated_at": "2026-07-21T00:56:52.153188Z",
       "provenance": "github_models"
     },
@@ -31043,15 +31007,6 @@
       "description_zh": "skills：Google产品和技术的智能体技能集合。",
       "generated_at": "2026-07-21T00:56:52.153188Z",
       "provenance": "github_models"
-    },
-    {
-      "repository_id": 1197990888,
-      "source_full_name": "Twigpine/openclaude",
-      "source_hash": "4ca67ab12365cea0c9f2dbb3b75112cd009206790a38f1a18955684c43b0ddb6",
-      "display_name_zh": "openclaude｜随处运行工具",
-      "description_zh": "随处运行，任意调用。",
-      "generated_at": "2026-09-30T06:05:05.752395Z",
-      "provenance": "model_api"
     },
     {
       "repository_id": 1198246700,
