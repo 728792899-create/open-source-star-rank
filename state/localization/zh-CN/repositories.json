@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-24T06:52:56.447452Z",
+  "generated_at": "2026-12-24T16:21:04.767746Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5171,
-    "localized_count": 4575,
-    "pending_count": 596,
+    "localized_count": 4573,
+    "pending_count": 598,
     "failed_count": 596,
-    "coverage_ratio": 0.884742
+    "coverage_ratio": 0.884355
   },
   "repositories": [
     {
@@ -28354,15 +28354,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 1133911335,
-      "source_full_name": "different-ai/openwork",
-      "source_hash": "945bbb8045a6325049f016896c5f65d09f5d3c1f8ae7220bebc374c20cc0c18b",
-      "display_name_zh": "openwork｜开源协作平台替代方案",
-      "description_zh": "开源替代方案，类似 Claude Cowork，由 opencode 提供支持。",
-      "generated_at": "2026-07-16T05:19:11.000860Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 1134272247,
       "source_full_name": "runcat-dev/RunCatNeo",
       "source_hash": "c23c091e71455fcfb88df9efea655af4069277086eff36ad4f5706eb376cb884",
@@ -38646,15 +38637,6 @@
       "source_hash": "77927ea9d7a5c46c4c9e7f9dfa5f5e08b32b64831cd8efe59515d0efbce2b715",
       "display_name_zh": "blip｜Omarchy 栏中的 iMessage",
       "description_zh": "在 Omarchy 栏中使用 iMessage，支持阅读、发送、群组与蓝色气泡，以 Mac 为网关、Linux 为客户端。",
-      "generated_at": "2026-09-27T05:55:57.020638Z",
-      "provenance": "model_api"
-    },
-    {
-      "repository_id": 1351919577,
-      "source_full_name": "AMAP-ML/LoopArena",
-      "source_hash": "6dcd059c579e35788189eb7576afd7c13b919b80f4f882105f69566760d1e644",
-      "display_name_zh": "LoopArena｜循环工程运行时控制器基准",
-      "description_zh": "将模型作为循环工程运行时控制器进行基准测试。",
       "generated_at": "2026-09-27T05:55:57.020638Z",
       "provenance": "model_api"
     },
