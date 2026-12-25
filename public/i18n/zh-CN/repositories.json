@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-25T07:09:49.238157Z",
+  "generated_at": "2026-12-25T16:16:21.047548Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5171,
-    "localized_count": 4573,
-    "pending_count": 598,
+    "localized_count": 4570,
+    "pending_count": 601,
     "failed_count": 598,
-    "coverage_ratio": 0.884355
+    "coverage_ratio": 0.883775
   },
   "repositories": [
     {
@@ -2225,15 +2225,6 @@
       "description_zh": "用于构建网页和原生用户界面的库。",
       "generated_at": "2026-07-18T00:14:53.937273Z",
       "provenance": "github_models"
-    },
-    {
-      "repository_id": 10270722,
-      "source_full_name": "google/go-github",
-      "source_hash": "55e764deb343c85e7c54fb276f7296c2f7be391ca885315328eaffb198c5aa9e",
-      "display_name_zh": "go-github｜GitHub v3 API 的 Go 库",
-      "description_zh": "用于访问 GitHub v3 API 的 Go 库。",
-      "generated_at": "2026-09-25T05:32:45.254187Z",
-      "provenance": "model_api"
     },
     {
       "repository_id": 10332822,
@@ -13646,15 +13637,6 @@
       "description_zh": "全栈 Web 框架。",
       "generated_at": "2026-09-24T04:29:49.592970Z",
       "provenance": "model_api"
-    },
-    {
-      "repository_id": 307843105,
-      "source_full_name": "Raphire/Win11Debloat",
-      "source_hash": "8e859d6a22ec471bb01846a3ef18f8832ee6329447886150cf1389cea79f9beb",
-      "display_name_zh": "Win11Debloat｜Windows 10 和 11 优化脚本",
-      "description_zh": "Win11Debloat 是一个简单轻量的 PowerShell 脚本，支持移除预装应用、禁用遥测等多种功能，适用于 Windows 10 和 Windows 11。",
-      "generated_at": "2026-07-16T05:19:11.000860Z",
-      "provenance": "github_models"
     },
     {
       "repository_id": 309512982,
@@ -38530,15 +38512,6 @@
       "display_name_zh": "dsh-trading｜智能体原生交易终端",
       "description_zh": "基于 DeepSeek Harness 的智能体原生交易终端，三栏 GUI 集成加密货币、US、CN 与 HK 市场，提供 19+ 可热插拔连接器，默认模拟运行且每笔实盘订单需人工确认，采用 BYOK 模式且不转售数据。",
       "generated_at": "2026-09-26T05:39:29.399495Z",
-      "provenance": "model_api"
-    },
-    {
-      "repository_id": 1351274581,
-      "source_full_name": "qunqin24/Pulse",
-      "source_hash": "9b398d7b538a83e8639bc5c0e1d0c04e21f7cd6256577f4f9b9dc61a76ba9fd4",
-      "display_name_zh": "Pulse｜AI 编码工具额度监控",
-      "description_zh": "了解 Claude Code、Codex、Cursor、Copilot 及其他 70+ 款 AI 编码工具还剩多少额度——一款免费、开源的 macOS 屏幕边缘监控工具。",
-      "generated_at": "2026-10-01T06:39:02.374651Z",
       "provenance": "model_api"
     },
     {
