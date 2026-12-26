@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-26T06:50:38.942034Z",
+  "generated_at": "2026-12-26T16:15:49.781416Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5171,
-    "localized_count": 4570,
-    "pending_count": 601,
+    "localized_count": 4565,
+    "pending_count": 606,
     "failed_count": 601,
-    "coverage_ratio": 0.883775
+    "coverage_ratio": 0.882808
   },
   "repositories": [
     {
@@ -9121,15 +9121,6 @@
       "provenance": "model_api"
     },
     {
-      "repository_id": 126493684,
-      "source_full_name": "gotenberg/gotenberg",
-      "source_hash": "d565c7ac07372533d89d8d8465d398b2d5966057bdc9936eeb16159cf31459fe",
-      "display_name_zh": "gotenberg｜支持 PDF 转换的开发者 API",
-      "description_zh": "gotenberg 提供开发者友好的 API，用于将多种文档格式转换为 PDF 等。",
-      "generated_at": "2026-07-17T00:57:38.909807Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 126576769,
       "source_full_name": "Velocidex/velociraptor",
       "source_hash": "ee9a606555a055c3f404343283a478a42f57ffd3eac9bef8627611c632b03c0d",
@@ -11881,15 +11872,6 @@
       "display_name_zh": "JavaFamily｜Java面试与学习指南",
       "description_zh": "涵盖Java面试和学习的核心知识指南。",
       "generated_at": "2026-07-19T04:16:17.702546Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 221458136,
-      "source_full_name": "Effect-TS/effect",
-      "source_hash": "39486030d348a66eeab4a7ad293a1101841552bdbbc0a44ec5b6c549d91bba20",
-      "display_name_zh": "effect｜TypeScript 应用构建框架",
-      "description_zh": "使用 TypeScript 构建生产就绪的应用程序",
-      "generated_at": "2026-07-20T18:28:18.246753Z",
       "provenance": "github_models"
     },
     {
@@ -15797,15 +15779,6 @@
       "description_zh": "以 CVE JSON 5 格式提供的官方 CVE 列表缓存。",
       "generated_at": "2026-09-25T05:32:45.254187Z",
       "provenance": "model_api"
-    },
-    {
-      "repository_id": 458648791,
-      "source_full_name": "paperless-ngx/paperless-ngx",
-      "source_hash": "965be53ac7911c23b14b1fc78b975c49efc9f371190256d3824d9d0df8f6d3b2",
-      "display_name_zh": "paperless-ngx｜文档管理系统",
-      "description_zh": "社区支持的文档管理系统，支持扫描、索引和归档。",
-      "generated_at": "2026-07-17T00:57:38.909807Z",
-      "provenance": "github_models"
     },
     {
       "repository_id": 460495920,
@@ -22420,15 +22393,6 @@
       "display_name_zh": "obsidianmd｜obsidian-clipper Obsidian网页剪辑器",
       "description_zh": "用于Obsidian的官方网页剪辑扩展，支持高亮和网页内容捕获。",
       "generated_at": "2026-07-21T00:56:52.153188Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 850267588,
-      "source_full_name": "78/xiaozhi-esp32",
-      "source_hash": "194fd94520d08fab6bfe35d7cfa6d01032d6d88984afeb18217d8fedff59a837",
-      "display_name_zh": "xiaozhi-esp32｜基于 MCP 的聊天机器人",
-      "description_zh": "xiaozhi-esp32 是一个基于 MCP 的聊天机器人项目。",
-      "generated_at": "2026-07-17T03:53:49.761324Z",
       "provenance": "github_models"
     },
     {
@@ -39888,15 +39852,6 @@
       "source_hash": "8485f0aafd8795e18a8848d0f9472ae0d12bf5d1fe78d527366a4d288ea07f67",
       "display_name_zh": "linkedin-agent-skill｜LinkedIn 运营技能集",
       "description_zh": "十一个免费 Claude 技能，用于运营 LinkedIn 账号：基于 21 个钩子公式发帖、评论、回复、个人资料评分、每周计划，以及一个去除 AI 痕迹并在发布前为草稿打分的拟人化工具。",
-      "generated_at": "2026-09-26T05:39:29.399495Z",
-      "provenance": "model_api"
-    },
-    {
-      "repository_id": 1360729146,
-      "source_full_name": "yappologistic/Sung",
-      "source_hash": "71f920856bed25972e81c1486f894314fa3f2d4e9c0ee51771e5592d6b957fe4",
-      "display_name_zh": "Sung｜Linux 原生 Material 3 音乐播放器",
-      "description_zh": "面向 Linux 的原生 Material 3 音乐播放器，支持 YouTube Music、本地音频、同步歌词与 Noctalia 主题。",
       "generated_at": "2026-09-26T05:39:29.399495Z",
       "provenance": "model_api"
     },

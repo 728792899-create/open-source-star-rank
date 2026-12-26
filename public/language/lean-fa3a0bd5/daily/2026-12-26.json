@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.4.0",
+  "date": "2026-12-26",
+  "timezone": "Asia/Shanghai",
+  "window_start": "2026-12-25T16:02:00Z",
+  "window_end": "2026-12-26T16:01:52Z",
+  "window_quality": {
+    "duration_minutes": 1439,
+    "valid_for_ranking": true,
+    "reason": "valid"
+  },
+  "candidate_count": 2000,
+  "collection": {
+    "search_result_counts": {
+      "recent_created": 1000,
+      "recent_active": 500,
+      "established_active": 500
+    },
+    "unique_discovered_count": 1882,
+    "candidate_added_count": 0,
+    "candidate_removed_count": 0,
+    "api_request_count": 1729,
+    "api_retry_count": 0,
+    "snapshot_expected_count": 2000,
+    "snapshot_complete_count": 2000,
+    "snapshot_completeness": 1.0
+  },
+  "language": "Lean",
+  "slug": "lean-fa3a0bd5",
+  "eligible_count": 5,
+  "ranking_limit": 500,
+  "entry_count": 5,
+  "entries": [
+    {
+      "repository_id": 129571436,
+      "full_name": "leanprover/lean4",
+      "description": "Lean 4 programming language and theorem prover",
+      "language": "Lean",
+      "stars_total": 11217,
+      "created_at": "2018-04-15T02:49:20Z",
+      "pushed_at": "2026-12-26T05:01:19Z",
+      "stars_gained": 15,
+      "html_url": "https://github.com/leanprover/lean4",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/7233018?v=4",
+      "knowledge_url": null,
+      "trend_7d": [
+        32,
+        25,
+        20,
+        16,
+        22,
+        15,
+        15
+      ],
+      "rank": 1,
+      "rank_change": 0
+    },
+    {
+      "repository_id": 365697493,
+      "full_name": "leanprover-community/mathlib4",
+      "description": "The math library of Lean 4",
+      "language": "Lean",
+      "stars_total": 4926,
+      "created_at": "2021-05-09T07:52:01Z",
+      "pushed_at": "2026-12-26T13:46:19Z",
+      "stars_gained": 11,
+      "html_url": "https://github.com/leanprover-community/mathlib4",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/41703605?v=4",
+      "knowledge_url": null,
+      "trend_7d": [
+        5,
+        5,
+        6,
+        4,
+        7,
+        6,
+        11
+      ],
+      "rank": 2,
+      "rank_change": 0
+    },
+    {
+      "repository_id": 1178494429,
+      "full_name": "nocompiler-dev/h5i",
+      "description": "A Rust framework for building and formally verifying applications with Lean 4. Compatible with Axum for web applications and Embassy for embedded firmware.",
+      "language": "Lean",
+      "stars_total": 1078,
+      "created_at": "2026-03-11T04:30:52Z",
+      "pushed_at": "2026-12-15T16:49:48Z",
+      "stars_gained": 3,
+      "html_url": "https://github.com/nocompiler-dev/h5i",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/272305047?v=4",
+      "knowledge_url": null,
+      "trend_7d": [
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "rank": 3,
+      "rank_change": 0
+    },
+    {
+      "repository_id": 1256881326,
+      "full_name": "TauCetiProject/TauCeti",
+      "description": "An AIs-welcome Lean library downstream of Mathlib: AI handle the implementation and review, humans write the roadmaps and review rubrics",
+      "language": "Lean",
+      "stars_total": 424,
+      "created_at": "2026-06-02T07:00:12Z",
+      "pushed_at": "2026-12-26T16:08:44Z",
+      "stars_gained": 3,
+      "html_url": "https://github.com/TauCetiProject/TauCeti",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/298123923?v=4",
+      "knowledge_url": null,
+      "trend_7d": [
+        5,
+        3,
+        2,
+        2,
+        3,
+        1,
+        3
+      ],
+      "rank": 4,
+      "rank_change": 0
+    },
+    {
+      "repository_id": 1355222070,
+      "full_name": "openai/PrimeGaps186",
+      "description": "Conditional Lean formalization and numerical certificate for prime gaps at most 186.",
+      "language": "Lean",
+      "stars_total": 174,
+      "created_at": "2026-09-02T20:53:32Z",
+      "pushed_at": "2026-09-02T20:53:40Z",
+      "stars_gained": 0,
+      "html_url": "https://github.com/openai/PrimeGaps186",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/14957082?v=4",
+      "knowledge_url": null,
+      "trend_7d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rank": 5,
+      "rank_change": 0
+    }
+  ]
+}
