@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-27T06:42:23.510634Z",
+  "generated_at": "2026-12-27T16:16:46.552182Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5171,
-    "localized_count": 4565,
-    "pending_count": 606,
+    "localized_count": 4563,
+    "pending_count": 608,
     "failed_count": 606,
-    "coverage_ratio": 0.882808
+    "coverage_ratio": 0.882421
   },
   "repositories": [
     {
@@ -10471,15 +10471,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 167694194,
-      "source_full_name": "blakeblackshear/frigate",
-      "source_hash": "78fdc85d1560e64c261a2756572d18bb9f27a5dc1a8b4d78768fc46b68ae1b09",
-      "display_name_zh": "frigate｜IP 摄像头实时目标检测 NVR",
-      "description_zh": "支持 IP 摄像头的实时本地目标检测网络录像机（NVR）。",
-      "generated_at": "2026-07-18T00:14:53.937273Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 167942942,
       "source_full_name": "abbodi1406/dotNetFx4xW7",
       "source_hash": "a8b28e03426a97ce8e26736043be136929c7ea1261f342b0cb809e9eb4152aac",
@@ -14716,15 +14707,6 @@
       "display_name_zh": "OceanBase｜AI 时代统一分布式数据库",
       "description_zh": "OceanBase 是面向 AI 时代的统一分布式数据库，开源、多模型，以单一引擎承载高要求工作负载。",
       "generated_at": "2026-09-24T04:29:49.592970Z",
-      "provenance": "model_api"
-    },
-    {
-      "repository_id": 373845609,
-      "source_full_name": "bramstroker/homeassistant-powercalc",
-      "source_hash": "9edaaa9d21a57ccd9e81decba2abc8b7bdf86ba7943c255ee05e33bc1a44af1d",
-      "display_name_zh": "homeassistant-powercalc｜功耗估算组件",
-      "description_zh": "Home Assistant 自定义组件，用于估算灯具及其他电器的功耗。",
-      "generated_at": "2026-09-25T05:32:45.254187Z",
       "provenance": "model_api"
     },
     {
