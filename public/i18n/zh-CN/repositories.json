@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-28T07:33:22.740015Z",
+  "generated_at": "2026-12-28T09:11:23.212635Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5171,
-    "localized_count": 4563,
-    "pending_count": 608,
+    "localized_count": 4557,
+    "pending_count": 614,
     "failed_count": 608,
-    "coverage_ratio": 0.882421
+    "coverage_ratio": 0.881261
   },
   "repositories": [
     {
@@ -5647,15 +5647,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 49970642,
-      "source_full_name": "yarnpkg/yarn",
-      "source_hash": "0378411fcd0cda6ef95dc92cbfa45fa28188fa0f2f50c3465779a23a0d012e83",
-      "display_name_zh": "yarn｜包管理工具（1.x 版本）",
-      "description_zh": "Yarn 1.x 版本已冻结，后续功能和修复将在 https://github.com/yarnpkg/berry 进行。",
-      "generated_at": "2026-07-18T05:26:34.961229Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 50074075,
       "source_full_name": "Stazed/seq42",
       "source_hash": "a711f05cb1bc5d05c00d6cb29059176aee998392a988e951c6e977ae2baf64b9",
@@ -8698,15 +8689,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 117372806,
-      "source_full_name": "yangshun/front-end-interview-handbook",
-      "source_hash": "d2062d5be8ee120ca1b159ee55a9ce1cb651245872a2b91c7b2d171567812041",
-      "display_name_zh": "front-end-interview-handbook｜2026前端面试手册",
-      "description_zh": "面向忙碌工程师的2026年前端面试准备资料",
-      "generated_at": "2026-07-18T05:26:34.961229Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 117591846,
       "source_full_name": "gotify/server",
       "source_hash": "9585b1f0195587496189e98da1d88cf390a6d0a929dc35e5736128cb15859328",
@@ -9451,15 +9433,6 @@
       "display_name_zh": "pypykatz｜纯Python版Mimikatz实现",
       "description_zh": "用纯Python实现的Mimikatz工具。",
       "generated_at": "2026-07-20T04:28:39.695110Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 135516270,
-      "source_full_name": "k3s-io/k3s",
-      "source_hash": "7d1de380bd42f2af9b24c81c53d1a5036eb3b0d6e92b3f9dfdcfec3e86b773c3",
-      "display_name_zh": "k3s｜轻量级 Kubernetes",
-      "description_zh": "k3s 是一个轻量级的 Kubernetes 发行版。",
-      "generated_at": "2026-07-18T05:26:34.961229Z",
       "provenance": "github_models"
     },
     {
@@ -14557,15 +14530,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 364474335,
-      "source_full_name": "google/zx",
-      "source_hash": "2553147890323b3b584637b9e835a47834a3132ffc227b742dd40fa8d08692f9",
-      "display_name_zh": "zx｜脚本编写工具",
-      "description_zh": "用于编写更优脚本的工具。",
-      "generated_at": "2026-07-19T04:16:17.702546Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 365005377,
       "source_full_name": "aristocratos/btop",
       "source_hash": "1264d2dcb8e69ccd6ccbc030f36e0286c03f2d48cf359efd75ff71b693beafe7",
@@ -14950,15 +14914,6 @@
       "display_name_zh": "dlss-swapper功能库",
       "description_zh": null,
       "generated_at": "2026-07-19T07:03:48.394229Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 393571599,
-      "source_full_name": "babysor/MockingBird",
-      "source_hash": "82602f24014573cd35495a42ba19957a51ee9b4b4ef7bf7e1563a4c665a84342",
-      "display_name_zh": "MockingBird｜5秒语音克隆与实时生成",
-      "description_zh": "MockingBird可在5秒内克隆声音，实现实时任意语音生成。",
-      "generated_at": "2026-07-19T04:16:17.702546Z",
       "provenance": "github_models"
     },
     {
@@ -28540,15 +28495,6 @@
       "display_name_zh": "amber-express｜支持 HAEO 的 Amber Electric Home Assistant 集成",
       "description_zh": "amber-express 是 Amber Electric 的 Home Assistant 集成，支持自适应轮询、WebSocket 和 HAEO 兼容。",
       "generated_at": "2026-07-19T17:30:28.788483Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 1141704318,
-      "source_full_name": "VoltAgent/awesome-openclaw-skills",
-      "source_hash": "94fdb5fd91c3d3f6226a50b52d5b7d6d8f5c0842bf04ee191d80cf2bfefaf960",
-      "display_name_zh": "awesome-openclaw-skills｜OpenClaw技能合集",
-      "description_zh": "收录5400+官方OpenClaw技能，经过筛选和分类的技能合集。",
-      "generated_at": "2026-07-22T04:10:29.437713Z",
       "provenance": "github_models"
     },
     {
