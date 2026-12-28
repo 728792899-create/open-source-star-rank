@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-28T09:11:23.212635Z",
+  "generated_at": "2026-12-28T16:16:25.791324Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5171,
-    "localized_count": 4557,
-    "pending_count": 614,
+    "localized_count": 4555,
+    "pending_count": 616,
     "failed_count": 608,
-    "coverage_ratio": 0.881261
+    "coverage_ratio": 0.880874
   },
   "repositories": [
     {
@@ -23944,15 +23944,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 939718385,
-      "source_full_name": "MeowDump/Integrity-Box",
-      "source_hash": "bdb535303552467491ec4c203c66bdb8c19e479a53e6d30c7bd5a9bb7ccb3be2",
-      "display_name_zh": "Integrity-Box｜Play Integrity 与系统环境管理工具包",
-      "description_zh": "Integrity-Box 是一个用于管理 Play Integrity 和系统环境的工具包。",
-      "generated_at": "2026-07-17T03:53:49.761324Z",
-      "provenance": "github_models"
-    },
-    {
       "repository_id": 940800109,
       "source_full_name": "becabdev/mybusfinder",
       "source_hash": "adf2d5ebb14be0a276812a047f293d6d3828de75698ec6494fc68fc7fcab99c6",
@@ -39852,15 +39843,6 @@
       "source_hash": "ce70f50092b09ebf2e58a03d226d65bd1ed3a61b956d66ad4c487c233efa544d",
       "display_name_zh": "PhotosBackup｜iOS 照片备份应用",
       "description_zh": "PhotosBackup iOS 应用",
-      "generated_at": "2026-09-26T05:39:29.399495Z",
-      "provenance": "model_api"
-    },
-    {
-      "repository_id": 1361249443,
-      "source_full_name": "itzender5820/mousiki",
-      "source_hash": "844ea78c186a30e0ce184ca3a2ae3e6f2b66de06656714b5ce7ef9a0be9ac4f0",
-      "display_name_zh": "mousiki｜高可定制 TUI 音乐播放器",
-      "description_zh": "一款高度可定制、快速轻量的 TUI 音乐播放器。",
       "generated_at": "2026-09-26T05:39:29.399495Z",
       "provenance": "model_api"
     },
