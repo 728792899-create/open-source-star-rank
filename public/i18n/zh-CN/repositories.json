@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-29T07:47:37.705041Z",
+  "generated_at": "2026-12-30T16:15:57.832147Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
-    "eligible_count": 5171,
-    "localized_count": 4555,
-    "pending_count": 616,
+    "eligible_count": 5251,
+    "localized_count": 4553,
+    "pending_count": 698,
     "failed_count": 616,
-    "coverage_ratio": 0.880874
+    "coverage_ratio": 0.867073
   },
   "repositories": [
     {
@@ -13450,15 +13450,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 299510783,
-      "source_full_name": "rui314/mold",
-      "source_hash": "6a56d9e099db08e1fc3d591e499e079e859fe5d3ebf6cf51029be5930070b857",
-      "display_name_zh": "mold｜Rust 现代链接器",
-      "description_zh": "mold：用 Rust 编写的现代链接器。",
-      "generated_at": "2026-09-24T04:29:49.592970Z",
-      "provenance": "model_api"
-    },
-    {
       "repository_id": 299588328,
       "source_full_name": "toUpperCase78/tiobe-index-ratings",
       "source_hash": "a9ee35c50eaf5c0f4a6ca15a21604315f4a75c49816ca70a28d586a6a3bb1400",
@@ -24031,15 +24022,6 @@
       "display_name_zh": "system-prompts-and-models-of-ai-tools｜FULL AI系统提示与模型合集",
       "description_zh": "system-prompts-and-models-of-ai-tools 收录了FULL Augment Code、Claude Code、Cluely等多款开源系统提示、内部工具及AI模型，支持VSCode和v0版本。",
       "generated_at": "2026-07-21T19:32:19.354346Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 943901988,
-      "source_full_name": "voidzero-dev/vite-plus",
-      "source_hash": "7aa4d844ef9e4dd979ac3c7ff85b0a02cf9282f92c0ec54bf7c939ee6f0ae869",
-      "display_name_zh": "vite-plus｜统一Web开发工具链",
-      "description_zh": "vite-plus是一个统一的Web开发工具链和入口，管理运行时、包管理器和前端工具链。",
-      "generated_at": "2026-07-21T00:56:52.153188Z",
       "provenance": "github_models"
     },
     {
