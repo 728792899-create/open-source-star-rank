@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "locale": "zh-CN",
-  "generated_at": "2026-12-31T07:30:35.589406Z",
+  "generated_at": "2026-12-31T16:17:13.863246Z",
   "model": "deepseek-flash",
   "prompt_version": "repository-localization-v2",
   "coverage": {
     "eligible_count": 5251,
-    "localized_count": 4553,
-    "pending_count": 698,
+    "localized_count": 4550,
+    "pending_count": 701,
     "failed_count": 633,
-    "coverage_ratio": 0.867073
+    "coverage_ratio": 0.866502
   },
   "repositories": [
     {
@@ -13000,15 +13000,6 @@
       "provenance": "github_models"
     },
     {
-      "repository_id": 275386910,
-      "source_full_name": "soxoj/maigret",
-      "source_hash": "6814343123b873b517ff2f70368dd50e7507d4d89781a6e5655f7ab39c771bfc",
-      "display_name_zh": "maigret｜用户名跨站信息收集",
-      "description_zh": "通过用户名从 6K 个网站收集个人档案信息。",
-      "generated_at": "2026-09-24T04:29:49.592970Z",
-      "provenance": "model_api"
-    },
-    {
       "repository_id": 275993885,
       "source_full_name": "appsmithorg/appsmith",
       "source_hash": "7bc674e4c6bb181ed94fbe751249924b2c45d5c0be598e6056858b834f691148",
@@ -17147,15 +17138,6 @@
       "description_zh": "LlamaIndex 是面向 AI 的文档处理平台。",
       "generated_at": "2026-09-24T04:29:49.592970Z",
       "provenance": "model_api"
-    },
-    {
-      "repository_id": 561730219,
-      "source_full_name": "krahets/hello-algo",
-      "source_hash": "137e73311b20f3fccbe5d109d6ef5271649041f5eeb83ffdb861f01fe2a87441",
-      "display_name_zh": "hello-algo｜多语言数据结构与算法教程（含 JS、TS）",
-      "description_zh": "《Hello 算法》：动画图解和一键运行的数据结构与算法教程，支持多语言及多种编程语言实现，包括 JS 和 TS。",
-      "generated_at": "2026-07-19T04:16:17.702546Z",
-      "provenance": "github_models"
     },
     {
       "repository_id": 561960509,
@@ -25822,15 +25804,6 @@
       "display_name_zh": "hiring-agent｜简历评估AI代理",
       "description_zh": "用于评估和评分简历的AI代理。",
       "generated_at": "2026-07-19T07:03:48.394229Z",
-      "provenance": "github_models"
-    },
-    {
-      "repository_id": 1028070615,
-      "source_full_name": "NevaMind-AI/memU",
-      "source_hash": "355d4c9c009e1035e23bfb2574f339d9de7a64e85f3bc079d26ae87e030c48e4",
-      "display_name_zh": "memU｜个人记忆管理",
-      "description_zh": "跨代理的个人记忆管理。",
-      "generated_at": "2026-07-21T00:56:52.153188Z",
       "provenance": "github_models"
     },
     {
