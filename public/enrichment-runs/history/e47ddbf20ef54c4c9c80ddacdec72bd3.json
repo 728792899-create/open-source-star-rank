@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "e47ddbf20ef54c4c9c80ddacdec72bd3",
+  "kind": "classification",
+  "started_at": "2026-12-31T07:30:41.816757Z",
+  "finished_at": "2026-12-31T07:30:42.779866+00:00",
+  "model": "deepseek-flash",
+  "attempted_projects": 20,
+  "accepted_projects": 0,
+  "failed_projects": 20,
+  "failures": [
+    {
+      "repository_id": 1213225,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 16072585,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 65848095,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 75277003,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 132464395,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 634043200,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 749647889,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 1079825753,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 1134426800,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 1274193533,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 1279659344,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 1287740001,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 1308157901,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 1409824666,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 1424671157,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 1425469723,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 1436993930,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 1492355998,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 1514605974,
+      "reason": "provider_http"
+    },
+    {
+      "repository_id": 1516403733,
+      "reason": "provider_http"
+    }
+  ],
+  "requests": 1,
+  "usage_responses": 0,
+  "unknown_usage_requests": 1,
+  "usage_complete": false,
+  "observed_tokens": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "cache_hit_tokens": 0,
+    "cache_miss_tokens": 0
+  },
+  "request_errors": {
+    "http_402": 1
+  },
+  "estimated_cost": null,
+  "pricing": {
+    "source": "https://api-docs.deepseek.com/quick_start/pricing",
+    "verified_on": "2026-09-24",
+    "valid_until": "2026-10-24",
+    "currency": "USD",
+    "cache_hit": [
+      "0.003",
+      "0.006"
+    ],
+    "cache_miss": [
+      "0.15",
+      "0.3"
+    ],
+    "output": [
+      "0.6",
+      "1.2"
+    ]
+  },
+  "pricing_status": "unavailable",
+  "billing_note": "估算区间并非账单；缺失用量或过期价格不计算费用。"
+}
